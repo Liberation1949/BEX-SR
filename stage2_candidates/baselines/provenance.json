@@ -1,0 +1,8 @@
+{
+  "02_reproduction/baseline_or.py": "0716dc0a325ce088b59ca4848a4efd6fa3d275a066f60df57809305b66227f39",
+  "02_reproduction/baseline_srls.py": "3f5dd8ffdc6f4abb76accb3c7434150e6876aa2937339a08d38369a8af9a2de1",
+  "02_reproduction/baseline_t2_tcg.py": "ce2e19fcae0c8b752a24c819a9b463403de97e3dd2d7e53d7461e36b010fc372",
+  "02_reproduction/baseline_t3_srcgp.py": "57cde111a1ab08492f49915ee5868dbfa76404220b882ee8653d5d2822f613d4",
+  "04_spike/CAND-01/cg_engine.py": "d60a27c42a08e7e57688ebc6b2a3daf76111e592160c1ba8f677fcb60d954deb",
+  "04_spike/CAND-01/solvers_steelman.py": "0083171833905642f6f511490cad74bde78288e79ab4159cae9bc217fef05142"
+}

@@ -1,0 +1,9 @@
+{
+  "width": 16,
+  "period_offer": "interval",
+  "initial_passes": 2,
+  "fanout": 4,
+  "sweeps": 4,
+  "breadth": 256,
+  "initial_permille": 500
+}

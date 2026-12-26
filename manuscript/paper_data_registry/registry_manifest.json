@@ -1,0 +1,61 @@
+{
+  "generator": "manuscript/scripts/build_paper_data.py",
+  "key_derived": {
+    "all16_sl3c_diff": 2.339297,
+    "b12_sl3c_diff": 2.475204,
+    "bex_vs_1st_r1_wins_60s": 5,
+    "cross_os_b04_diff": 0.1609,
+    "ho6_bex_edits_60s": 1374,
+    "opt01_cpu_s": 157.046875,
+    "rep0_differs_rows": 7,
+    "v10_cpu_s": 15233.144351,
+    "v10_sealed_runs": 904
+  },
+  "languages_generated": [
+    "en",
+    "zh"
+  ],
+  "output_sha256": {
+    "generated_macros.tex": "b0178a0a96801392851b464aac0fc85f37537b6b478674ef73a72a7ddc9f6493",
+    "generated_tables_en.tex": "27776315ecab0998663e83a75c5d83c5d53376c6068140419ee92d9f15aa4ea6",
+    "generated_tables_zh.tex": "2bad1225550e34c3e8c0adcb976a22e2228a083dbe4d1f5887217cb8fba614ab"
+  },
+  "schema_version": "1.1",
+  "source_sha256": {
+    "01_literature/venue_exemplars.md": "6a6904ea46dc1d75ba40344ab0065e3697b410f6ad78bff2055fa234a738a5f2",
+    "formal_experiments/data_csv/batch1_motivation_reserved16.csv": "b0993ec20d5569d2930bcc15b288ccd2ed1f7f118b589ea9bc5a82514fcb3a95",
+    "formal_experiments/data_csv/batch2_aux_8t.csv": "a7b032ad40be21fb0dbffbf85579c01031cb7638ba584591fad75c70c7530b5f",
+    "formal_experiments/data_csv/batch2_runs_heavy300.csv": "4c89f6c3f4ba58ebdebb14beed8fee7890533a54f5408f5faf09302b5518c3e0",
+    "formal_experiments/data_csv/batch2_runs_reserved16.csv": "2b76d8963d646bfa2823402b044b743212513f0bf223397c1ece77dc17e412b7",
+    "formal_experiments/data_csv/batch2_seed_flips.csv": "ad556f9258de3a741f7353131ca5b6ad9296058e3a2f061b302e9a5e025d79b0",
+    "formal_experiments/data_csv/batch2_sl2_timing.csv": "2e0ae976ee49cda919ceea13e50d9ca8227bf91f13d51a38f98297edaa3f21b7",
+    "formal_experiments/data_csv/batch2_sprint_eval10.csv": "6b9e6468d161af42f46950a0c7d6b45b45c596ec8268f2cd54b2f981c262b87f",
+    "formal_experiments/data_csv/batch3_bex_inf.csv": "b74a5218ea77d0a2a8f4a2c5245332869224ae6ae6662a4f4bd0afce83ed316b",
+    "formal_experiments/data_csv/batch3_budget_cert_reserved16.csv": "e0d68dd918c0cce8454297fd438fc65fc5867fe07c71a30aed7167c187a082e9",
+    "formal_experiments/data_csv/batch3_placebo_corridor36.csv": "dc4f1749a0d73e0b55601b19778fd5303c14d9221e7829cde6ee7c34cdc99c25",
+    "formal_experiments/data_csv/batch3_placebo_reserved16.csv": "f560e7207b11b325982ca0e8c8a7e6d93d1402896e3964777701068e11527cfe",
+    "formal_experiments/data_csv/batch4_external_screening_log.csv": "03e559a86ba2076d4dc0b3812d76447d791a8ea2108aa7802bf7a5c2cb92cd06",
+    "formal_experiments/data_csv/batch4_scaling_all32.csv": "f8858db9b435f053ef05614b5a676251fe5e3447d4d0ecfaad884695848f0265",
+    "formal_experiments/data_csv/compute_stage4.csv": "b3b4623e01dfc45c8bc92e8861ad7f602443ec447a0b23601679be5fdf15875b",
+    "formal_experiments/data_csv/four_eyes_all32.csv": "45077844c3c39ffce5faa17afbb055f10369a6ef767684c08350959cfac50a3d",
+    "formal_experiments/data_csv/four_eyes_reserved16.csv": "5898e0552cf7a6c93e87bdd34f5f814c0b6ad9482262bd5a23a4bda937c2af7c",
+    "formal_experiments/data_csv/opt01_sl2_eval_timing.csv": "72e15b5c9f8471484bac5a5765d2105dbebeb9a777f62796295c75455c27ed2d",
+    "formal_experiments/sl2_eval_timing/compute_opt01.csv": "5ee05a145fbd3da6263f2a2dd95e1c726daf7550b5adfb3b74c62adf46d945d8",
+    "formal_experiments/stats/batch1_stats.json": "515c1f5a95fa3e8859cf1ca5c54061734138f33441618a47c0a16910ace69cd0",
+    "formal_experiments/stats/batch2_stats.json": "6d8e5ff73a2becdeb9fc941dc5a12b3ee65989c80e7f128ba74ce71fc5f32f9b",
+    "formal_experiments/stats/batch3_stats.json": "5bdfb6360a454e95e3a5d7b7aa5343f47d216238de5fd7b7b7cad0f69f4e0120",
+    "formal_experiments/stats/batch4_stats.json": "b3ad36e884677b223f835452c1298a0f41a079ac9da5382504d116d06a533e90",
+    "stage2_method/implementation/config.json": "554418b614fd058fe2b3f1fa9c293c692d8cb64de061dae84bbdeb6bd66f8392",
+    "stage2_method/reproducibility/environment.json": "d767742809c851268c6764be3f811e495a29daf5e142b7aedf714876331e0622"
+  },
+  "zero_silent_omission": {
+    "external_sources_screened": 13,
+    "four_eyes_all32_methods": 14,
+    "four_eyes_reserved16_methods": 14,
+    "opt01_rows": 12,
+    "placebo_corridor36_modes": 5,
+    "placebo_reserved16_modes": 6,
+    "seed_flips_rows": 16,
+    "status": "PASS"
+  }
+}

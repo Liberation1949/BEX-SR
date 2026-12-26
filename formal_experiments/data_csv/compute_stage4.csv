@@ -1,0 +1,16 @@
+utc,batch,phase,script,cells,cpu_s,wall_s,peak_rss_bytes,peak_rss_MiB,exit_code,status,notes
+2026-12-23T16:12:52.459+00:00,preflight,run,formal_experiments/supervise_s4.py,5,10.656250,11.178690,50024448,47.707,0,OK,"threads=1,allow_reserved=False,inf=False,planned=5"
+2026-12-23T16:13:46.602+00:00,EXP-S4-MCF,mcf_certificates,formal_experiments/mcf_references.py,16,37.359375,38.041169,431075328,411.105,0,OK,period_cap_s=300.0
+2026-12-23T18:35:42.838+00:00,b2_main,run,formal_experiments/supervise_s4.py,704,8431.890625,8480.013465,672817152,641.648,0,OK,"threads=1,allow_reserved=True,inf=False,planned=704"
+2026-12-23T18:56:07.153+00:00,b2_main,judge,formal_experiments/judge_s4.py,704,1185.656250,1214.291532,196558848,187.453,0,OK,rebinds=377
+2026-12-23T18:57:30.738+00:00,EXP-S4-B3-PARITY,parity,formal_experiments/scripts/run_batch3_placebo.py,12,0.133318,9.459877,3792896,3.617,0,OK,placebo_v4 parity
+2026-12-23T19:02:36.728+00:00,EXP-S4-B3-CORRIDOR36,probe,formal_experiments/scripts/run_batch3_placebo.py,396,7.035530,42.727492,4210688,4.016,0,OK,"nb_ov=279/86026,rp_fb=0"
+2026-12-23T19:20:10.754+00:00,EXP-S4-B3-PLACEBO-R16,probe,formal_experiments/scripts/run_batch3_placebo.py,192,1020.053628,1046.976897,191074304,182.223,0,OK,"16 reserved x 12 modes/seeds, 10s reserve=1"
+2026-12-23T19:23:59.621+00:00,b3_inf,run,formal_experiments/supervise_s4.py,32,219.406250,221.545899,301862912,287.879,0,OK,"threads=1,allow_reserved=True,inf=True,planned=32"
+2026-12-23T19:25:42.744+00:00,b3_inf,judge,formal_experiments/judge_s4.py,32,100.296875,102.486027,191746048,182.863,0,OK,rebinds=11
+2026-12-23T20:04:12.692+00:00,b2_heavy,run,formal_experiments/supervise_s4.py,72,2300.468750,2299.784737,680509440,648.984,0,OK,"threads=1,allow_reserved=True,inf=False,planned=72"
+2026-12-23T20:10:58.338+00:00,b2_heavy,judge,formal_experiments/judge_s4.py,72,398.984375,404.990741,193441792,184.480,0,OK,rebinds=19
+2026-12-23T20:14:14.450+00:00,b2_sl2_timing,run,formal_experiments/supervise_s4.py,24,193.328125,195.806943,561393664,535.387,0,OK,"threads=1,allow_reserved=True,inf=False,planned=24"
+2026-12-23T20:15:59.562+00:00,b2_sl2_timing,judge,formal_experiments/judge_s4.py,24,102.796875,104.492327,146059264,139.293,0,OK,rebinds=10
+2026-12-23T20:28:15.266+00:00,b2_aux8t,run,formal_experiments/supervise_s4.py,72,887.187500,729.092267,807841792,770.418,0,OK,"threads=8,allow_reserved=True,inf=False,planned=72"
+2026-12-23T20:33:59.875+00:00,b2_aux8t,judge,formal_experiments/judge_s4.py,72,337.890625,344.031205,190394368,181.574,0,OK,rebinds=28

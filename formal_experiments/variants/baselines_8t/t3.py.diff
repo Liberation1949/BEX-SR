@@ -1,0 +1,20 @@
+--- stage2/t3.py
++++ baselines_8t/t3.py
+@@ -423,7 +423,7 @@
+                 wall_s=time.perf_counter()-t_start,budget_used=used_b,status=status_str)
+ 
+ 
+-def solve_t3_instance(inst,ecmp,deadline):
++def solve_t3_instance(inst,ecmp,deadline,n_threads=1):
+     # As in the original checkpoints, the last computed table is held to
+     # the end of the horizon. Explicit API/budget fallback is never eligible.
+     cur_paths=default_paths(inst)
+@@ -434,7 +434,7 @@
+         if left<0.08:
+             break
+         dl=time.perf_counter()+left/(inst.horizon-t)
+-        row=_solve_period_srcgp(inst,ecmp,t,prev,dl,True,1)
++        row=_solve_period_srcgp(inst,ecmp,t,prev,dl,True,int(n_threads))
+         prev=row.pop('paths')
+         stats.append(row)
+         for d,p in enumerate(prev):

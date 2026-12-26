@@ -1,0 +1,14 @@
+{
+  "binary_bytes": 211024,
+  "binary_sha256": "4083608fced990874c303c5ccf9ce4046a28f8321e75732743dcca212eceea43",
+  "build_command": "g++ -std=c++20 -O3 -DNDEBUG -fno-rtti -I'<REPO_ROOT>/stage2_method/implementation/native' '<REPO_ROOT>/formal_experiments/variants/placebo_v4/placebo_bex.cpp' -o '<REPO_ROOT>/formal_experiments/variants/placebo_v4/placebo_bex'",
+  "build_wall_s": 8.712,
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+  "copied_from": "stage3_audit/probes/placebo_bex.cpp",
+  "include_headers": "read-only stage2_method/implementation/native/",
+  "orig_source_sha256": "ed20361b608e2f8e957f9b9e02c27f951a7809d20b6fd09c478c0e5c193c55b4",
+  "purpose": "Confirmatory 2x2 causal placebo + BEX_NO_FLOOR_HEUR on blind Reserved 16 and corridor36",
+  "source_sha256": "ed20361b608e2f8e957f9b9e02c27f951a7809d20b6fd09c478c0e5c193c55b4",
+  "utc": "2026-12-23T18:57:29.991+00:00",
+  "variant_id": "placebo_v4"
+}

@@ -1,0 +1,4188 @@
+{
+  "aux_8t_heldout6": {
+    "10s": {
+      "SL1": {
+        "BOTH_FAIL": 0,
+        "LOSS": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "TIE": 0,
+        "WIN": 6
+      },
+      "SL2": {
+        "BOTH_FAIL": 0,
+        "LOSS": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "TIE": 0,
+        "WIN": 5
+      },
+      "SL3-Cpp": {
+        "BOTH_FAIL": 0,
+        "LOSS": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "TIE": 0,
+        "WIN": 5
+      },
+      "T2_TCG_Diag": {
+        "BOTH_FAIL": 0,
+        "LOSS": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "TIE": 0,
+        "WIN": 6
+      },
+      "T3_SR_CGP": {
+        "BOTH_FAIL": 0,
+        "LOSS": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "TIE": 0,
+        "WIN": 6
+      }
+    },
+    "60s": {
+      "SL1": {
+        "BOTH_FAIL": 0,
+        "LOSS": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "TIE": 0,
+        "WIN": 6
+      },
+      "SL2": {
+        "BOTH_FAIL": 0,
+        "LOSS": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "TIE": 0,
+        "WIN": 5
+      },
+      "SL3-Cpp": {
+        "BOTH_FAIL": 0,
+        "LOSS": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "TIE": 0,
+        "WIN": 5
+      },
+      "T2_TCG_Diag": {
+        "BOTH_FAIL": 0,
+        "LOSS": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "TIE": 0,
+        "WIN": 6
+      },
+      "T3_SR_CGP": {
+        "BOTH_FAIL": 0,
+        "LOSS": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "TIE": 0,
+        "WIN": 6
+      }
+    }
+  },
+  "bex_3d_pareto_nondominated_out_of_16": {
+    "10s": 9,
+    "60s": 11
+  },
+  "cohorts_descriptive": {
+    "Eval": {
+      "BEST_SL_10s": {
+        "BOTH_FAIL": 0,
+        "L": 2,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 8,
+        "cp_ci95": [
+          0.44390453769235844,
+          0.9747892736731666
+        ],
+        "p_exact": 0.109375,
+        "r1bs": 2
+      },
+      "BEST_SL_60s": {
+        "BOTH_FAIL": 0,
+        "L": 2,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 8,
+        "cp_ci95": [
+          0.44390453769235844,
+          0.9747892736731666
+        ],
+        "p_exact": 0.109375,
+        "r1bs": 2
+      },
+      "BEST_SL_PLUS_10s": {
+        "BOTH_FAIL": 0,
+        "L": 2,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 8,
+        "cp_ci95": [
+          0.44390453769235844,
+          0.9747892736731666
+        ],
+        "p_exact": 0.109375,
+        "r1bs": 2
+      },
+      "BEST_SL_PLUS_60s": {
+        "BOTH_FAIL": 0,
+        "L": 2,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 8,
+        "cp_ci95": [
+          0.44390453769235844,
+          0.9747892736731666
+        ],
+        "p_exact": 0.109375,
+        "r1bs": 2
+      },
+      "BEX-1stOnly_10s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 10,
+        "cp_ci95": [
+          0.6915028921812392,
+          1.0
+        ],
+        "p_exact": 0.001953125,
+        "r1bs": 0
+      },
+      "BEX-1stOnly_60s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 10,
+        "cp_ci95": [
+          0.6915028921812392,
+          1.0
+        ],
+        "p_exact": 0.001953125,
+        "r1bs": 0
+      },
+      "SL2_10s": {
+        "BOTH_FAIL": 0,
+        "L": 2,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 8,
+        "cp_ci95": [
+          0.44390453769235844,
+          0.9747892736731666
+        ],
+        "p_exact": 0.109375,
+        "r1bs": 2
+      },
+      "SL2_60s": {
+        "BOTH_FAIL": 0,
+        "L": 2,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 8,
+        "cp_ci95": [
+          0.44390453769235844,
+          0.9747892736731666
+        ],
+        "p_exact": 0.109375,
+        "r1bs": 2
+      },
+      "SL3-Cpp_10s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 10,
+        "cp_ci95": [
+          0.6915028921812392,
+          1.0
+        ],
+        "p_exact": 0.001953125,
+        "r1bs": 0
+      },
+      "SL3-Cpp_60s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 10,
+        "cp_ci95": [
+          0.6915028921812392,
+          1.0
+        ],
+        "p_exact": 0.001953125,
+        "r1bs": 0
+      }
+    },
+    "HeldOut": {
+      "BEST_SL_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "BEST_SL_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "BEST_SL_PLUS_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "BEST_SL_PLUS_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "BEX-1stOnly_10s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 6,
+        "cp_ci95": [
+          0.5407418735600995,
+          1.0
+        ],
+        "p_exact": 0.03125,
+        "r1bs": 0
+      },
+      "BEX-1stOnly_60s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 6,
+        "cp_ci95": [
+          0.5407418735600995,
+          1.0
+        ],
+        "p_exact": 0.03125,
+        "r1bs": 0
+      },
+      "SL2_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "SL2_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "SL3-Cpp_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "SL3-Cpp_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      }
+    },
+    "Reserved": {
+      "BEST_SL_10s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 13,
+        "cp_ci95": [
+          0.5435434537683882,
+          0.9595262660940541
+        ],
+        "p_exact": 0.021270751953125,
+        "r1bs": 2
+      },
+      "BEST_SL_60s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 13,
+        "cp_ci95": [
+          0.5435434537683882,
+          0.9595262660940541
+        ],
+        "p_exact": 0.021270751953125,
+        "r1bs": 2
+      },
+      "BEST_SL_PLUS_10s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 13,
+        "cp_ci95": [
+          0.5435434537683882,
+          0.9595262660940541
+        ],
+        "p_exact": 0.021270751953125,
+        "r1bs": 2
+      },
+      "BEST_SL_PLUS_60s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 13,
+        "cp_ci95": [
+          0.5435434537683882,
+          0.9595262660940541
+        ],
+        "p_exact": 0.021270751953125,
+        "r1bs": 2
+      },
+      "BEX-1stOnly_10s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 16,
+        "cp_ci95": [
+          0.7940927857921772,
+          1.0
+        ],
+        "p_exact": 3.0517578125e-05,
+        "r1bs": 0
+      },
+      "BEX-1stOnly_60s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 16,
+        "cp_ci95": [
+          0.7940927857921772,
+          1.0
+        ],
+        "p_exact": 3.0517578125e-05,
+        "r1bs": 0
+      },
+      "SL2_10s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 13,
+        "cp_ci95": [
+          0.5435434537683882,
+          0.9595262660940541
+        ],
+        "p_exact": 0.021270751953125,
+        "r1bs": 2
+      },
+      "SL2_60s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 13,
+        "cp_ci95": [
+          0.5435434537683882,
+          0.9595262660940541
+        ],
+        "p_exact": 0.021270751953125,
+        "r1bs": 2
+      },
+      "SL3-Cpp_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 15,
+        "cp_ci95": [
+          0.697679261565468,
+          0.9984188882772341
+        ],
+        "p_exact": 0.000518798828125,
+        "r1bs": 0
+      },
+      "SL3-Cpp_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 15,
+        "cp_ci95": [
+          0.697679261565468,
+          0.9984188882772341
+        ],
+        "p_exact": 0.000518798828125,
+        "r1bs": 0
+      }
+    },
+    "Reserved_without02": {
+      "BEST_SL_10s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 12,
+        "cp_ci95": [
+          0.5191088661931469,
+          0.9566879948941633
+        ],
+        "p_exact": 0.03515625,
+        "r1bs": 2
+      },
+      "BEST_SL_60s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 12,
+        "cp_ci95": [
+          0.5191088661931469,
+          0.9566879948941633
+        ],
+        "p_exact": 0.03515625,
+        "r1bs": 2
+      },
+      "BEST_SL_PLUS_10s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 12,
+        "cp_ci95": [
+          0.5191088661931469,
+          0.9566879948941633
+        ],
+        "p_exact": 0.03515625,
+        "r1bs": 2
+      },
+      "BEST_SL_PLUS_60s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 12,
+        "cp_ci95": [
+          0.5191088661931469,
+          0.9566879948941633
+        ],
+        "p_exact": 0.03515625,
+        "r1bs": 2
+      },
+      "BEX-1stOnly_10s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 15,
+        "cp_ci95": [
+          0.7819806390894659,
+          1.0
+        ],
+        "p_exact": 6.103515625e-05,
+        "r1bs": 0
+      },
+      "BEX-1stOnly_60s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 15,
+        "cp_ci95": [
+          0.7819806390894659,
+          1.0
+        ],
+        "p_exact": 6.103515625e-05,
+        "r1bs": 0
+      },
+      "SL2_10s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 12,
+        "cp_ci95": [
+          0.5191088661931469,
+          0.9566879948941633
+        ],
+        "p_exact": 0.03515625,
+        "r1bs": 2
+      },
+      "SL2_60s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 12,
+        "cp_ci95": [
+          0.5191088661931469,
+          0.9566879948941633
+        ],
+        "p_exact": 0.03515625,
+        "r1bs": 2
+      },
+      "SL3-Cpp_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 14,
+        "cp_ci95": [
+          0.6805154334216966,
+          0.9983135697586473
+        ],
+        "p_exact": 0.0009765625,
+        "r1bs": 0
+      },
+      "SL3-Cpp_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 14,
+        "cp_ci95": [
+          0.6805154334216966,
+          0.9983135697586473
+        ],
+        "p_exact": 0.0009765625,
+        "r1bs": 0
+      }
+    },
+    "Reserved_without02_12": {
+      "BEST_SL_10s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 11,
+        "cp_ci95": [
+          0.4920243229515281,
+          0.9534207121101327
+        ],
+        "p_exact": 0.057373046875,
+        "r1bs": 2
+      },
+      "BEST_SL_60s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 11,
+        "cp_ci95": [
+          0.4920243229515281,
+          0.9534207121101327
+        ],
+        "p_exact": 0.057373046875,
+        "r1bs": 2
+      },
+      "BEST_SL_PLUS_10s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 11,
+        "cp_ci95": [
+          0.4920243229515281,
+          0.9534207121101327
+        ],
+        "p_exact": 0.057373046875,
+        "r1bs": 2
+      },
+      "BEST_SL_PLUS_60s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 11,
+        "cp_ci95": [
+          0.4920243229515281,
+          0.9534207121101327
+        ],
+        "p_exact": 0.057373046875,
+        "r1bs": 2
+      },
+      "BEX-1stOnly_10s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 14,
+        "cp_ci95": [
+          0.7683642383498834,
+          1.0
+        ],
+        "p_exact": 0.0001220703125,
+        "r1bs": 0
+      },
+      "BEX-1stOnly_60s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 14,
+        "cp_ci95": [
+          0.7683642383498834,
+          1.0
+        ],
+        "p_exact": 0.0001220703125,
+        "r1bs": 0
+      },
+      "SL2_10s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 11,
+        "cp_ci95": [
+          0.4920243229515281,
+          0.9534207121101327
+        ],
+        "p_exact": 0.057373046875,
+        "r1bs": 2
+      },
+      "SL2_60s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 11,
+        "cp_ci95": [
+          0.4920243229515281,
+          0.9534207121101327
+        ],
+        "p_exact": 0.057373046875,
+        "r1bs": 2
+      },
+      "SL3-Cpp_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 13,
+        "cp_ci95": [
+          0.6613155100681788,
+          0.9981932193408746
+        ],
+        "p_exact": 0.0018310546875,
+        "r1bs": 0
+      },
+      "SL3-Cpp_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 13,
+        "cp_ci95": [
+          0.6613155100681788,
+          0.9981932193408746
+        ],
+        "p_exact": 0.0018310546875,
+        "r1bs": 0
+      }
+    },
+    "Reserved_without12": {
+      "BEST_SL_10s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 12,
+        "cp_ci95": [
+          0.5191088661931469,
+          0.9566879948941633
+        ],
+        "p_exact": 0.03515625,
+        "r1bs": 2
+      },
+      "BEST_SL_60s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 12,
+        "cp_ci95": [
+          0.5191088661931469,
+          0.9566879948941633
+        ],
+        "p_exact": 0.03515625,
+        "r1bs": 2
+      },
+      "BEST_SL_PLUS_10s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 12,
+        "cp_ci95": [
+          0.5191088661931469,
+          0.9566879948941633
+        ],
+        "p_exact": 0.03515625,
+        "r1bs": 2
+      },
+      "BEST_SL_PLUS_60s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 12,
+        "cp_ci95": [
+          0.5191088661931469,
+          0.9566879948941633
+        ],
+        "p_exact": 0.03515625,
+        "r1bs": 2
+      },
+      "BEX-1stOnly_10s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 15,
+        "cp_ci95": [
+          0.7819806390894659,
+          1.0
+        ],
+        "p_exact": 6.103515625e-05,
+        "r1bs": 0
+      },
+      "BEX-1stOnly_60s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 15,
+        "cp_ci95": [
+          0.7819806390894659,
+          1.0
+        ],
+        "p_exact": 6.103515625e-05,
+        "r1bs": 0
+      },
+      "SL2_10s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 12,
+        "cp_ci95": [
+          0.5191088661931469,
+          0.9566879948941633
+        ],
+        "p_exact": 0.03515625,
+        "r1bs": 2
+      },
+      "SL2_60s": {
+        "BOTH_FAIL": 0,
+        "L": 3,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 12,
+        "cp_ci95": [
+          0.5191088661931469,
+          0.9566879948941633
+        ],
+        "p_exact": 0.03515625,
+        "r1bs": 2
+      },
+      "SL3-Cpp_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 14,
+        "cp_ci95": [
+          0.6805154334216966,
+          0.9983135697586473
+        ],
+        "p_exact": 0.0009765625,
+        "r1bs": 0
+      },
+      "SL3-Cpp_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 14,
+        "cp_ci95": [
+          0.6805154334216966,
+          0.9983135697586473
+        ],
+        "p_exact": 0.0009765625,
+        "r1bs": 0
+      }
+    },
+    "Reserved_withoutD3": {
+      "BEST_SL_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 6,
+        "cp_ci95": [
+          0.4212768029568048,
+          0.9963897031380994
+        ],
+        "p_exact": 0.125,
+        "r1bs": 0
+      },
+      "BEST_SL_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 6,
+        "cp_ci95": [
+          0.4212768029568048,
+          0.9963897031380994
+        ],
+        "p_exact": 0.125,
+        "r1bs": 0
+      },
+      "BEST_SL_PLUS_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 6,
+        "cp_ci95": [
+          0.4212768029568048,
+          0.9963897031380994
+        ],
+        "p_exact": 0.125,
+        "r1bs": 0
+      },
+      "BEST_SL_PLUS_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 6,
+        "cp_ci95": [
+          0.4212768029568048,
+          0.9963897031380994
+        ],
+        "p_exact": 0.125,
+        "r1bs": 0
+      },
+      "BEX-1stOnly_10s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 7,
+        "cp_ci95": [
+          0.5903836027749966,
+          1.0
+        ],
+        "p_exact": 0.015625,
+        "r1bs": 0
+      },
+      "BEX-1stOnly_60s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 7,
+        "cp_ci95": [
+          0.5903836027749966,
+          1.0
+        ],
+        "p_exact": 0.015625,
+        "r1bs": 0
+      },
+      "SL2_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 6,
+        "cp_ci95": [
+          0.4212768029568048,
+          0.9963897031380994
+        ],
+        "p_exact": 0.125,
+        "r1bs": 0
+      },
+      "SL2_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 6,
+        "cp_ci95": [
+          0.4212768029568048,
+          0.9963897031380994
+        ],
+        "p_exact": 0.125,
+        "r1bs": 0
+      },
+      "SL3-Cpp_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 6,
+        "cp_ci95": [
+          0.4212768029568048,
+          0.9963897031380994
+        ],
+        "p_exact": 0.125,
+        "r1bs": 0
+      },
+      "SL3-Cpp_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 6,
+        "cp_ci95": [
+          0.4212768029568048,
+          0.9963897031380994
+        ],
+        "p_exact": 0.125,
+        "r1bs": 0
+      }
+    },
+    "Strict": {
+      "BEST_SL_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "BEST_SL_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "BEST_SL_PLUS_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "BEST_SL_PLUS_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "BEX-1stOnly_10s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 6,
+        "cp_ci95": [
+          0.5407418735600995,
+          1.0
+        ],
+        "p_exact": 0.03125,
+        "r1bs": 0
+      },
+      "BEX-1stOnly_60s": {
+        "BOTH_FAIL": 0,
+        "L": 0,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 6,
+        "cp_ci95": [
+          0.5407418735600995,
+          1.0
+        ],
+        "p_exact": 0.03125,
+        "r1bs": 0
+      },
+      "SL2_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "SL2_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "SL3-Cpp_10s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      },
+      "SL3-Cpp_60s": {
+        "BOTH_FAIL": 0,
+        "L": 1,
+        "OTHER_FAIL": 0,
+        "SELF_FAIL": 0,
+        "T": 0,
+        "W": 5,
+        "cp_ci95": [
+          0.35876542100232517,
+          0.9957892554855106
+        ],
+        "p_exact": 0.21875,
+        "r1bs": 0
+      }
+    }
+  },
+  "edit_ratios_rep0": {
+    "10s": {
+      "BEX_over_SL2": 5.567,
+      "BEX_over_SL3Cpp": 1.419,
+      "BEX_sum_dist": 1670,
+      "SL2_sum_dist": 300,
+      "SL3Cpp_sum_dist": 1177
+    },
+    "60s": {
+      "BEX_over_SL2": 3.173,
+      "BEX_over_SL3Cpp": 1.461,
+      "BEX_sum_dist": 1720,
+      "SL2_sum_dist": 542,
+      "SL3Cpp_sum_dist": 1177
+    }
+  },
+  "empirical_circuit_breaker": {
+    "reasons": [],
+    "triggered": false
+  },
+  "heavy_300s": {
+    "BEST_SL": {
+      "A_LOSS": 0,
+      "A_WIN": 2,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 0,
+      "C_LOSS": 1,
+      "C_WIN": 1,
+      "LOSS": 1,
+      "N": 4,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 3,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 3
+        },
+        "1": {
+          "LOSS": 1,
+          "WIN": 3
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 3
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.19412044968324338,
+          0.9936905367902902
+        ],
+        "losses": 1,
+        "n_nontie": 4,
+        "p_exact": 0.625,
+        "p_min_possible": 0.125,
+        "win_rate": 0.75,
+        "wins": 3
+      }
+    },
+    "BEST_SL_PLUS": {
+      "A_LOSS": 0,
+      "A_WIN": 1,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 1,
+      "C_LOSS": 1,
+      "C_WIN": 1,
+      "LOSS": 1,
+      "N": 4,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 3,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 3
+        },
+        "1": {
+          "LOSS": 1,
+          "WIN": 3
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 3
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.19412044968324338,
+          0.9936905367902902
+        ],
+        "losses": 1,
+        "n_nontie": 4,
+        "p_exact": 0.625,
+        "p_min_possible": 0.125,
+        "win_rate": 0.75,
+        "wins": 3
+      }
+    },
+    "BEX-1stOnly": {
+      "A_LOSS": 0,
+      "A_WIN": 0,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 0,
+      "C_LOSS": 0,
+      "C_WIN": 4,
+      "LOSS": 0,
+      "N": 4,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 4,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "WIN": 4
+        },
+        "1": {
+          "WIN": 4
+        },
+        "2": {
+          "WIN": 4
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.3976353643835253,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 4,
+        "p_exact": 0.125,
+        "p_min_possible": 0.125,
+        "win_rate": 1.0,
+        "wins": 4
+      }
+    },
+    "BEX-NoCert": {
+      "A_LOSS": 0,
+      "A_WIN": 0,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 0,
+      "C_LOSS": 2,
+      "C_WIN": 2,
+      "LOSS": 2,
+      "N": 4,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 2,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 2,
+          "WIN": 2
+        },
+        "1": {
+          "LOSS": 2,
+          "WIN": 2
+        },
+        "2": {
+          "LOSS": 2,
+          "WIN": 2
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.06758598648854294,
+          0.932414013511457
+        ],
+        "losses": 2,
+        "n_nontie": 4,
+        "p_exact": 1.0,
+        "p_min_possible": 0.125,
+        "win_rate": 0.5,
+        "wins": 2
+      }
+    },
+    "BEX_0": {
+      "A_LOSS": 0,
+      "A_WIN": 0,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 0,
+      "C_LOSS": 1,
+      "C_WIN": 3,
+      "LOSS": 1,
+      "N": 4,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 3,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 3
+        },
+        "1": {
+          "LOSS": 1,
+          "WIN": 3
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 3
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.19412044968324338,
+          0.9936905367902902
+        ],
+        "losses": 1,
+        "n_nontie": 4,
+        "p_exact": 0.625,
+        "p_min_possible": 0.125,
+        "win_rate": 0.75,
+        "wins": 3
+      }
+    },
+    "OR_DEFAULT": {
+      "A_LOSS": 0,
+      "A_WIN": 3,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 0,
+      "C_LOSS": 0,
+      "C_WIN": 1,
+      "LOSS": 0,
+      "N": 4,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 4,
+      "avoided_overload": 1,
+      "created_overload": 0,
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "WIN": 4
+        },
+        "1": {
+          "WIN": 4
+        },
+        "2": {
+          "WIN": 4
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.3976353643835253,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 4,
+        "p_exact": 0.125,
+        "p_min_possible": 0.125,
+        "win_rate": 1.0,
+        "wins": 4
+      }
+    },
+    "SL1": {
+      "A_LOSS": 0,
+      "A_WIN": 2,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 1,
+      "C_LOSS": 0,
+      "C_WIN": 1,
+      "LOSS": 0,
+      "N": 4,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 4,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "WIN": 4
+        },
+        "1": {
+          "WIN": 4
+        },
+        "2": {
+          "WIN": 4
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.3976353643835253,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 4,
+        "p_exact": 0.125,
+        "p_min_possible": 0.125,
+        "win_rate": 1.0,
+        "wins": 4
+      }
+    },
+    "SL2": {
+      "A_LOSS": 0,
+      "A_WIN": 2,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 1,
+      "C_LOSS": 0,
+      "C_WIN": 1,
+      "LOSS": 0,
+      "N": 4,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 4,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "WIN": 4
+        },
+        "1": {
+          "WIN": 4
+        },
+        "2": {
+          "WIN": 4
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.3976353643835253,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 4,
+        "p_exact": 0.125,
+        "p_min_possible": 0.125,
+        "win_rate": 1.0,
+        "wins": 4
+      }
+    },
+    "SL3": {
+      "A_LOSS": 0,
+      "A_WIN": 2,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 0,
+      "C_LOSS": 1,
+      "C_WIN": 1,
+      "LOSS": 1,
+      "N": 4,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 3,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 3
+        },
+        "1": {
+          "LOSS": 1,
+          "WIN": 3
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 3
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.19412044968324338,
+          0.9936905367902902
+        ],
+        "losses": 1,
+        "n_nontie": 4,
+        "p_exact": 0.625,
+        "p_min_possible": 0.125,
+        "win_rate": 0.75,
+        "wins": 3
+      }
+    },
+    "SL3-Cpp": {
+      "A_LOSS": 0,
+      "A_WIN": 1,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 1,
+      "C_LOSS": 0,
+      "C_WIN": 2,
+      "LOSS": 0,
+      "N": 4,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 4,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "WIN": 4
+        },
+        "1": {
+          "WIN": 4
+        },
+        "2": {
+          "WIN": 4
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.3976353643835253,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 4,
+        "p_exact": 0.125,
+        "p_min_possible": 0.125,
+        "win_rate": 1.0,
+        "wins": 4
+      }
+    },
+    "SRLS": {
+      "A_LOSS": 0,
+      "A_WIN": 2,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 1,
+      "C_LOSS": 0,
+      "C_WIN": 1,
+      "LOSS": 0,
+      "N": 4,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 4,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "WIN": 4
+        },
+        "1": {
+          "WIN": 4
+        },
+        "2": {
+          "WIN": 4
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.3976353643835253,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 4,
+        "p_exact": 0.125,
+        "p_min_possible": 0.125,
+        "win_rate": 1.0,
+        "wins": 4
+      }
+    },
+    "T2_TCG_Diag": {
+      "A_LOSS": 0,
+      "A_WIN": 2,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 1,
+      "C_LOSS": 0,
+      "C_WIN": 1,
+      "LOSS": 0,
+      "N": 4,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 4,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "WIN": 4
+        },
+        "1": {
+          "WIN": 4
+        },
+        "2": {
+          "WIN": 4
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.3976353643835253,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 4,
+        "p_exact": 0.125,
+        "p_min_possible": 0.125,
+        "win_rate": 1.0,
+        "wins": 4
+      }
+    },
+    "T3_SR_CGP": {
+      "A_LOSS": 0,
+      "A_WIN": 3,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 0,
+      "C_LOSS": 0,
+      "C_WIN": 1,
+      "LOSS": 0,
+      "N": 4,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 4,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "WIN": 4
+        },
+        "1": {
+          "WIN": 4
+        },
+        "2": {
+          "WIN": 4
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.3976353643835253,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 4,
+        "p_exact": 0.125,
+        "p_min_possible": 0.125,
+        "win_rate": 1.0,
+        "wins": 4
+      }
+    }
+  },
+  "primary_family_m6": {
+    "BEX_vs_BEST_SL_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 2,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 1,
+      "B_WIN": 2,
+      "C_LOSS": 2,
+      "C_WIN": 9,
+      "LOSS": 3,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 13,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 7885729497481939996,
+        "hl_boot_ci95": [
+          0.0,
+          0.1403016208356312
+        ],
+        "hodges_lehmann": 0.010228795850050515,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": 0.1697187702440198,
+        "mean_diff_boot_ci95": [
+          -0.016449291473055988,
+          0.4952917099891404
+        ],
+        "mean_opp": 0.3472361573845494,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.001434409999999997,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.03872852559144168
+        ],
+        "median_opp": 0.07181474069791852,
+        "metric": "sum_excess_period_mlu_BEX_vs_BEST_SL_10s",
+        "n": 16,
+        "n_nonzero": 9,
+        "paired_rank_biserial": 0.6888888888888889,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.07421875,
+        "wilcoxon_stat": 7.0
+      },
+      "n_flips": 2,
+      "n_rep0_differs_from_maj": 1,
+      "per_rep": {
+        "0": {
+          "LOSS": 4,
+          "WIN": 12
+        },
+        "1": {
+          "LOSS": 3,
+          "WIN": 13
+        },
+        "2": {
+          "LOSS": 4,
+          "WIN": 12
+        }
+      },
+      "rank1_backslide": 2,
+      "reject_holm_005": true,
+      "sign_test": {
+        "cp_ci95": [
+          0.5435434537683882,
+          0.9595262660940541
+        ],
+        "losses": 3,
+        "n_nontie": 16,
+        "p_exact": 0.021270751953125,
+        "p_holm_m6": 0.04254150390625,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.8125,
+        "wins": 13
+      }
+    },
+    "BEX_vs_BEST_SL_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 2,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 1,
+      "B_WIN": 2,
+      "C_LOSS": 2,
+      "C_WIN": 9,
+      "LOSS": 3,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 13,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 6901668564122632807,
+        "hl_boot_ci95": [
+          0.0,
+          0.08520365668395724
+        ],
+        "hodges_lehmann": 0.0084507,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": 0.07380939752548152,
+        "mean_diff_boot_ci95": [
+          -0.08161926269205229,
+          0.2815428881353015
+        ],
+        "mean_opp": 0.2500892846660111,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.032451745591441684
+        ],
+        "median_opp": 0.054212116770155576,
+        "metric": "sum_excess_period_mlu_BEX_vs_BEST_SL_60s",
+        "n": 16,
+        "n_nonzero": 9,
+        "paired_rank_biserial": 0.37777777777777777,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.359375,
+        "wilcoxon_stat": 14.0
+      },
+      "n_flips": 2,
+      "n_rep0_differs_from_maj": 1,
+      "per_rep": {
+        "0": {
+          "LOSS": 4,
+          "WIN": 12
+        },
+        "1": {
+          "LOSS": 3,
+          "WIN": 13
+        },
+        "2": {
+          "LOSS": 4,
+          "WIN": 12
+        }
+      },
+      "rank1_backslide": 2,
+      "reject_holm_005": true,
+      "sign_test": {
+        "cp_ci95": [
+          0.5435434537683882,
+          0.9595262660940541
+        ],
+        "losses": 3,
+        "n_nontie": 16,
+        "p_exact": 0.021270751953125,
+        "p_holm_m6": 0.04254150390625,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.8125,
+        "wins": 13
+      }
+    },
+    "BEX_vs_BEX-1stOnly_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 0,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 4,
+      "C_LOSS": 0,
+      "C_WIN": 12,
+      "LOSS": 0,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 16,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 12130777661200122595,
+        "hl_boot_ci95": [
+          0.0,
+          0.014576610850050515
+        ],
+        "hodges_lehmann": 0.0,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": -0.008138417724657551,
+        "mean_diff_boot_ci95": [
+          -0.04290401168141638,
+          0.013086910522378328
+        ],
+        "mean_opp": 0.16937896941587208,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.00869563
+        ],
+        "median_opp": 0.05890103598044588,
+        "metric": "sum_excess_period_mlu_BEX_vs_BEX-1stOnly_10s",
+        "n": 16,
+        "n_nonzero": 6,
+        "paired_rank_biserial": 0.42857142857142855,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.4375,
+        "wilcoxon_stat": 6.0
+      },
+      "n_flips": 1,
+      "n_rep0_differs_from_maj": 1,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "1": {
+          "WIN": 16
+        },
+        "2": {
+          "WIN": 16
+        }
+      },
+      "rank1_backslide": 0,
+      "reject_holm_005": true,
+      "sign_test": {
+        "cp_ci95": [
+          0.7940927857921772,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 16,
+        "p_exact": 3.0517578125e-05,
+        "p_holm_m6": 0.00018310546875,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 1.0,
+        "wins": 16
+      }
+    },
+    "BEX_vs_BEX-1stOnly_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 0,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 4,
+      "C_LOSS": 0,
+      "C_WIN": 12,
+      "LOSS": 0,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 16,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 2814188585663884597,
+        "hl_boot_ci95": [
+          0.0,
+          0.014819385827035302
+        ],
+        "hodges_lehmann": 0.0,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": -0.004669667724657547,
+        "mean_diff_boot_ci95": [
+          -0.03217972714260113,
+          0.012955857662509705
+        ],
+        "mean_opp": 0.17161021941587207,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.00869563
+        ],
+        "median_opp": 0.05890103598044588,
+        "metric": "sum_excess_period_mlu_BEX_vs_BEX-1stOnly_60s",
+        "n": 16,
+        "n_nonzero": 6,
+        "paired_rank_biserial": 0.42857142857142855,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.4375,
+        "wilcoxon_stat": 6.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "WIN": 16
+        },
+        "1": {
+          "WIN": 16
+        },
+        "2": {
+          "WIN": 16
+        }
+      },
+      "rank1_backslide": 0,
+      "reject_holm_005": true,
+      "sign_test": {
+        "cp_ci95": [
+          0.7940927857921772,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 16,
+        "p_exact": 3.0517578125e-05,
+        "p_holm_m6": 0.00018310546875,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 1.0,
+        "wins": 16
+      }
+    },
+    "BEX_vs_SL3-Cpp_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 1,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 1,
+      "B_WIN": 5,
+      "C_LOSS": 0,
+      "C_WIN": 9,
+      "LOSS": 1,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 15,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 1384032117182506077,
+        "hl_boot_ci95": [
+          0.0,
+          0.10164244664490187
+        ],
+        "hodges_lehmann": 0.012398519596845896,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": 0.15284232311593055,
+        "mean_diff_boot_ci95": [
+          -0.05455257064000572,
+          0.4905927946505839
+        ],
+        "mean_opp": 0.33035971025646016,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.03239438
+        ],
+        "median_opp": 0.05890103598044588,
+        "metric": "sum_excess_period_mlu_BEX_vs_SL3-Cpp_10s",
+        "n": 16,
+        "n_nonzero": 9,
+        "paired_rank_biserial": 0.6,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.12890625,
+        "wilcoxon_stat": 9.0
+      },
+      "n_flips": 1,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "1": {
+          "WIN": 16
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 15
+        }
+      },
+      "rank1_backslide": 0,
+      "reject_holm_005": true,
+      "sign_test": {
+        "cp_ci95": [
+          0.697679261565468,
+          0.9984188882772341
+        ],
+        "losses": 1,
+        "n_nontie": 16,
+        "p_exact": 0.000518798828125,
+        "p_holm_m6": 0.0020751953125,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.9375,
+        "wins": 15
+      }
+    },
+    "BEX_vs_SL3-Cpp_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 1,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 1,
+      "B_WIN": 5,
+      "C_LOSS": 0,
+      "C_WIN": 9,
+      "LOSS": 1,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 15,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 15010400652247948712,
+        "hl_boot_ci95": [
+          0.0,
+          0.11491005639011108
+        ],
+        "hodges_lehmann": 0.012398519596845896,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": 0.15407982311593055,
+        "mean_diff_boot_ci95": [
+          -0.05236240764287225,
+          0.4934959247886952
+        ],
+        "mean_opp": 0.33035971025646016,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.03239438
+        ],
+        "median_opp": 0.05890103598044588,
+        "metric": "sum_excess_period_mlu_BEX_vs_SL3-Cpp_60s",
+        "n": 16,
+        "n_nonzero": 9,
+        "paired_rank_biserial": 0.6,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.12890625,
+        "wilcoxon_stat": 9.0
+      },
+      "n_flips": 1,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "1": {
+          "WIN": 16
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 15
+        }
+      },
+      "rank1_backslide": 0,
+      "reject_holm_005": true,
+      "sign_test": {
+        "cp_ci95": [
+          0.697679261565468,
+          0.9984188882772341
+        ],
+        "losses": 1,
+        "n_nontie": 16,
+        "p_exact": 0.000518798828125,
+        "p_holm_m6": 0.0020751953125,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.9375,
+        "wins": 15
+      }
+    }
+  },
+  "protocol_version": "V1.0 (Frozen)",
+  "secondary_all_opponents": {
+    "BEX_vs_BEX-1stOnly_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 0,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 4,
+      "C_LOSS": 0,
+      "C_WIN": 12,
+      "LOSS": 0,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 16,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 12130777661200122595,
+        "hl_boot_ci95": [
+          0.0,
+          0.014576610850050515
+        ],
+        "hodges_lehmann": 0.0,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": -0.008138417724657551,
+        "mean_diff_boot_ci95": [
+          -0.04290401168141638,
+          0.013086910522378328
+        ],
+        "mean_opp": 0.16937896941587208,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.00869563
+        ],
+        "median_opp": 0.05890103598044588,
+        "metric": "sum_excess_period_mlu_BEX_vs_BEX-1stOnly_10s",
+        "n": 16,
+        "n_nonzero": 6,
+        "paired_rank_biserial": 0.42857142857142855,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.4375,
+        "wilcoxon_stat": 6.0
+      },
+      "n_flips": 1,
+      "n_rep0_differs_from_maj": 1,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "1": {
+          "WIN": 16
+        },
+        "2": {
+          "WIN": 16
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.7940927857921772,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 16,
+        "p_exact": 3.0517578125e-05,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 1.0,
+        "wins": 16
+      }
+    },
+    "BEX_vs_BEX-1stOnly_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 0,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 4,
+      "C_LOSS": 0,
+      "C_WIN": 12,
+      "LOSS": 0,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 16,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 2814188585663884597,
+        "hl_boot_ci95": [
+          0.0,
+          0.014819385827035302
+        ],
+        "hodges_lehmann": 0.0,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": -0.004669667724657547,
+        "mean_diff_boot_ci95": [
+          -0.03217972714260113,
+          0.012955857662509705
+        ],
+        "mean_opp": 0.17161021941587207,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.00869563
+        ],
+        "median_opp": 0.05890103598044588,
+        "metric": "sum_excess_period_mlu_BEX_vs_BEX-1stOnly_60s",
+        "n": 16,
+        "n_nonzero": 6,
+        "paired_rank_biserial": 0.42857142857142855,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.4375,
+        "wilcoxon_stat": 6.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "WIN": 16
+        },
+        "1": {
+          "WIN": 16
+        },
+        "2": {
+          "WIN": 16
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.7940927857921772,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 16,
+        "p_exact": 3.0517578125e-05,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 1.0,
+        "wins": 16
+      }
+    },
+    "BEX_vs_BEX-NoCert_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 0,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 1,
+      "C_LOSS": 5,
+      "C_WIN": 7,
+      "LOSS": 5,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 3,
+      "WIN": 8,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 5485120705536206437,
+        "hl_boot_ci95": [
+          -0.00981705836876691,
+          0.0
+        ],
+        "hodges_lehmann": 0.0,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": -0.011483382296095865,
+        "mean_diff_boot_ci95": [
+          -0.03322301459219173,
+          0.0
+        ],
+        "mean_opp": 0.16603400484443376,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.0
+        ],
+        "median_opp": 0.04398332092010506,
+        "metric": "sum_excess_period_mlu_BEX_vs_BEX-NoCert_10s",
+        "n": 16,
+        "n_nonzero": 2,
+        "paired_rank_biserial": -1.0,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.5,
+        "wilcoxon_stat": 0.0
+      },
+      "n_flips": 1,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 5,
+          "TIE": 3,
+          "WIN": 8
+        },
+        "1": {
+          "LOSS": 4,
+          "TIE": 3,
+          "WIN": 9
+        },
+        "2": {
+          "LOSS": 5,
+          "TIE": 3,
+          "WIN": 8
+        }
+      },
+      "rank1_backslide": 1,
+      "sign_test": {
+        "cp_ci95": [
+          0.31577760291406304,
+          0.8614206611098394
+        ],
+        "losses": 5,
+        "n_nontie": 13,
+        "p_exact": 0.5810546875,
+        "p_min_possible": 0.000244140625,
+        "win_rate": 0.6153846153846154,
+        "wins": 8
+      }
+    },
+    "BEX_vs_BEX-NoCert_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 0,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 1,
+      "C_LOSS": 4,
+      "C_WIN": 8,
+      "LOSS": 4,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 3,
+      "WIN": 9,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 13505001528942759773,
+        "hl_boot_ci95": [
+          -0.00981705836876691,
+          0.0
+        ],
+        "hodges_lehmann": 0.0,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": -0.01725213229609586,
+        "mean_diff_boot_ci95": [
+          -0.05052926459219172,
+          0.0
+        ],
+        "mean_opp": 0.15902775484443377,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.0
+        ],
+        "median_opp": 0.04398332092010506,
+        "metric": "sum_excess_period_mlu_BEX_vs_BEX-NoCert_60s",
+        "n": 16,
+        "n_nonzero": 2,
+        "paired_rank_biserial": -1.0,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.5,
+        "wilcoxon_stat": 0.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 4,
+          "TIE": 3,
+          "WIN": 9
+        },
+        "1": {
+          "LOSS": 4,
+          "TIE": 3,
+          "WIN": 9
+        },
+        "2": {
+          "LOSS": 4,
+          "TIE": 3,
+          "WIN": 9
+        }
+      },
+      "rank1_backslide": 1,
+      "sign_test": {
+        "cp_ci95": [
+          0.3857383382492956,
+          0.9090796054279033
+        ],
+        "losses": 4,
+        "n_nontie": 13,
+        "p_exact": 0.266845703125,
+        "p_min_possible": 0.000244140625,
+        "win_rate": 0.6923076923076923,
+        "wins": 9
+      }
+    },
+    "BEX_vs_BEX_0_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 0,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 1,
+      "B_WIN": 3,
+      "C_LOSS": 5,
+      "C_WIN": 6,
+      "LOSS": 6,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 1,
+      "WIN": 9,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 2184708896199925302,
+        "hl_boot_ci95": [
+          -0.006850000000000023,
+          0.0
+        ],
+        "hodges_lehmann": 0.0,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": -0.001263388342477743,
+        "mean_diff_boot_ci95": [
+          -0.005940225647468118,
+          0.0029795484437689403
+        ],
+        "mean_opp": 0.1762539987980519,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.0
+        ],
+        "median_opp": 0.054212116770155576,
+        "metric": "sum_excess_period_mlu_BEX_vs_BEX_0_10s",
+        "n": 16,
+        "n_nonzero": 3,
+        "paired_rank_biserial": -0.3333333333333333,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.75,
+        "wilcoxon_stat": 2.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 6,
+          "TIE": 1,
+          "WIN": 9
+        },
+        "1": {
+          "LOSS": 6,
+          "TIE": 1,
+          "WIN": 9
+        },
+        "2": {
+          "LOSS": 6,
+          "TIE": 1,
+          "WIN": 9
+        }
+      },
+      "rank1_backslide": 1,
+      "sign_test": {
+        "cp_ci95": [
+          0.3228697662062816,
+          0.8366356761404865
+        ],
+        "losses": 6,
+        "n_nontie": 15,
+        "p_exact": 0.6072387695312499,
+        "p_min_possible": 6.103515625e-05,
+        "win_rate": 0.6,
+        "wins": 9
+      }
+    },
+    "BEX_vs_BEX_0_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 0,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 3,
+      "C_LOSS": 4,
+      "C_WIN": 8,
+      "LOSS": 4,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 1,
+      "WIN": 11,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 1901726670849898186,
+        "hl_boot_ci95": [
+          -0.0011999999999999789,
+          0.0
+        ],
+        "hodges_lehmann": 0.0,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": -0.0005571383424777376,
+        "mean_diff_boot_ci95": [
+          -0.005207213471202161,
+          0.0036857984437689457
+        ],
+        "mean_opp": 0.1757227487980519,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.0
+        ],
+        "median_opp": 0.054212116770155576,
+        "metric": "sum_excess_period_mlu_BEX_vs_BEX_0_60s",
+        "n": 16,
+        "n_nonzero": 3,
+        "paired_rank_biserial": -0.3333333333333333,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.75,
+        "wilcoxon_stat": 2.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 4,
+          "TIE": 1,
+          "WIN": 11
+        },
+        "1": {
+          "LOSS": 4,
+          "TIE": 1,
+          "WIN": 11
+        },
+        "2": {
+          "LOSS": 4,
+          "TIE": 1,
+          "WIN": 11
+        }
+      },
+      "rank1_backslide": 1,
+      "sign_test": {
+        "cp_ci95": [
+          0.44899675896302943,
+          0.9221284537089564
+        ],
+        "losses": 4,
+        "n_nontie": 15,
+        "p_exact": 0.11846923828124999,
+        "p_min_possible": 6.103515625e-05,
+        "win_rate": 0.7333333333333333,
+        "wins": 11
+      }
+    },
+    "BEX_vs_OR_DEFAULT_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 12,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 1,
+      "C_LOSS": 0,
+      "C_WIN": 3,
+      "LOSS": 0,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 16,
+      "avoided_overload": 6,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 2873385395852739076,
+        "hl_boot_ci95": [
+          0.3969942273465449,
+          1.58873248
+        ],
+        "hodges_lehmann": 0.8739131,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": 1.0256039549839064,
+        "mean_diff_boot_ci95": [
+          0.5381551708072486,
+          1.5980262186529823
+        ],
+        "mean_opp": 1.203121342124436,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.7202069495765036,
+        "median_diff_boot_ci95": [
+          0.10352194495412848,
+          1.58873248
+        ],
+        "median_opp": 0.8809666356359757,
+        "metric": "sum_excess_period_mlu_BEX_vs_OR_DEFAULT_10s",
+        "n": 16,
+        "n_nonzero": 12,
+        "paired_rank_biserial": 1.0,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.00048828125,
+        "wilcoxon_stat": 0.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "WIN": 16
+        },
+        "1": {
+          "WIN": 16
+        },
+        "2": {
+          "WIN": 16
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.7940927857921772,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 16,
+        "p_exact": 3.0517578125e-05,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 1.0,
+        "wins": 16
+      }
+    },
+    "BEX_vs_OR_DEFAULT_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 12,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 1,
+      "C_LOSS": 0,
+      "C_WIN": 3,
+      "LOSS": 0,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 16,
+      "avoided_overload": 6,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 17104591168565141352,
+        "hl_boot_ci95": [
+          0.3857087043687901,
+          1.5523176253331714
+        ],
+        "hodges_lehmann": 0.8739131,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": 1.0268414549839064,
+        "mean_diff_boot_ci95": [
+          0.5362998050672128,
+          1.5840208000097353
+        ],
+        "mean_opp": 1.203121342124436,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.7202069495765036,
+        "median_diff_boot_ci95": [
+          0.10352194495412848,
+          1.58873248
+        ],
+        "median_opp": 0.8809666356359757,
+        "metric": "sum_excess_period_mlu_BEX_vs_OR_DEFAULT_60s",
+        "n": 16,
+        "n_nonzero": 12,
+        "paired_rank_biserial": 1.0,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.00048828125,
+        "wilcoxon_stat": 0.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "WIN": 16
+        },
+        "1": {
+          "WIN": 16
+        },
+        "2": {
+          "WIN": 16
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.7940927857921772,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 16,
+        "p_exact": 3.0517578125e-05,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 1.0,
+        "wins": 16
+      }
+    },
+    "BEX_vs_SL1_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 4,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 2,
+      "C_LOSS": 2,
+      "C_WIN": 8,
+      "LOSS": 2,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 14,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 3778511900822115349,
+        "hl_boot_ci95": [
+          0.0084507,
+          0.4891367033681588
+        ],
+        "hodges_lehmann": 0.10002206774798633,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": 0.3107714738532205,
+        "mean_diff_boot_ci95": [
+          0.06004875627224963,
+          0.6620722043704895
+        ],
+        "mean_opp": 0.4882888609937502,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.018241212106329084,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.20004413549597266
+        ],
+        "median_opp": 0.09418806390353476,
+        "metric": "sum_excess_period_mlu_BEX_vs_SL1_10s",
+        "n": 16,
+        "n_nonzero": 11,
+        "paired_rank_biserial": 1.0,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.0009765625,
+        "wilcoxon_stat": 0.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 2,
+          "WIN": 14
+        },
+        "1": {
+          "LOSS": 2,
+          "WIN": 14
+        },
+        "2": {
+          "LOSS": 2,
+          "WIN": 14
+        }
+      },
+      "rank1_backslide": 2,
+      "sign_test": {
+        "cp_ci95": [
+          0.6165237631507365,
+          0.9844863961845861
+        ],
+        "losses": 2,
+        "n_nontie": 16,
+        "p_exact": 0.004180908203125,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.875,
+        "wins": 14
+      }
+    },
+    "BEX_vs_SL1_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 4,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 2,
+      "C_LOSS": 2,
+      "C_WIN": 8,
+      "LOSS": 2,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 14,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 12532400493048187050,
+        "hl_boot_ci95": [
+          0.00434784,
+          0.6863690742830643
+        ],
+        "hodges_lehmann": 0.10002206774798633,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": 0.2686716330953304,
+        "mean_diff_boot_ci95": [
+          0.058519460307498244,
+          0.5284781126118543
+        ],
+        "mean_opp": 0.44495152023586,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.018241212106329084,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.2073785433732346
+        ],
+        "median_opp": 0.0644609118022518,
+        "metric": "sum_excess_period_mlu_BEX_vs_SL1_60s",
+        "n": 16,
+        "n_nonzero": 11,
+        "paired_rank_biserial": 0.8181818181818182,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.013671875,
+        "wilcoxon_stat": 6.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 2,
+          "WIN": 14
+        },
+        "1": {
+          "LOSS": 2,
+          "WIN": 14
+        },
+        "2": {
+          "LOSS": 2,
+          "WIN": 14
+        }
+      },
+      "rank1_backslide": 2,
+      "sign_test": {
+        "cp_ci95": [
+          0.6165237631507365,
+          0.9844863961845861
+        ],
+        "losses": 2,
+        "n_nontie": 16,
+        "p_exact": 0.004180908203125,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.875,
+        "wins": 14
+      }
+    },
+    "BEX_vs_SL2_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 2,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 1,
+      "B_WIN": 6,
+      "C_LOSS": 2,
+      "C_WIN": 5,
+      "LOSS": 3,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 13,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 11224851538960888920,
+        "hl_boot_ci95": [
+          0.0,
+          0.24141896136638863
+        ],
+        "hodges_lehmann": 0.0084507,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": 0.17724222667327108,
+        "mean_diff_boot_ci95": [
+          -0.021991169856600875,
+          0.5184078291421861
+        ],
+        "mean_opp": 0.3547596138138007,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.001434409999999997,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.02045759170010103
+        ],
+        "median_opp": 0.054212116770155576,
+        "metric": "sum_excess_period_mlu_BEX_vs_SL2_10s",
+        "n": 16,
+        "n_nonzero": 10,
+        "paired_rank_biserial": 0.45454545454545453,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.232421875,
+        "wilcoxon_stat": 15.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 3,
+          "WIN": 13
+        },
+        "1": {
+          "LOSS": 3,
+          "WIN": 13
+        },
+        "2": {
+          "LOSS": 3,
+          "WIN": 13
+        }
+      },
+      "rank1_backslide": 2,
+      "sign_test": {
+        "cp_ci95": [
+          0.5435434537683882,
+          0.9595262660940541
+        ],
+        "losses": 3,
+        "n_nontie": 16,
+        "p_exact": 0.021270751953125,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.8125,
+        "wins": 13
+      }
+    },
+    "BEX_vs_SL2_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 2,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 1,
+      "B_WIN": 6,
+      "C_LOSS": 2,
+      "C_WIN": 5,
+      "LOSS": 3,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 13,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 13677727969531729336,
+        "hl_boot_ci95": [
+          -0.02632648047931968,
+          0.10913571355279908
+        ],
+        "hodges_lehmann": 0.00639927,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": 0.13308021376165746,
+        "mean_diff_boot_ci95": [
+          -0.08786745825024198,
+          0.4856511256069587
+        ],
+        "mean_opp": 0.3093601009021871,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.02045759170010103
+        ],
+        "median_opp": 0.0416479100608288,
+        "metric": "sum_excess_period_mlu_BEX_vs_SL2_60s",
+        "n": 16,
+        "n_nonzero": 10,
+        "paired_rank_biserial": 0.2,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.625,
+        "wilcoxon_stat": 22.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 3,
+          "WIN": 13
+        },
+        "1": {
+          "LOSS": 3,
+          "WIN": 13
+        },
+        "2": {
+          "LOSS": 3,
+          "WIN": 13
+        }
+      },
+      "rank1_backslide": 2,
+      "sign_test": {
+        "cp_ci95": [
+          0.5435434537683882,
+          0.9595262660940541
+        ],
+        "losses": 3,
+        "n_nontie": 16,
+        "p_exact": 0.021270751953125,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.8125,
+        "wins": 13
+      }
+    },
+    "BEX_vs_SL3-Cpp_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 1,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 1,
+      "B_WIN": 5,
+      "C_LOSS": 0,
+      "C_WIN": 9,
+      "LOSS": 1,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 15,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 1384032117182506077,
+        "hl_boot_ci95": [
+          0.0,
+          0.10164244664490187
+        ],
+        "hodges_lehmann": 0.012398519596845896,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": 0.15284232311593055,
+        "mean_diff_boot_ci95": [
+          -0.05455257064000572,
+          0.4905927946505839
+        ],
+        "mean_opp": 0.33035971025646016,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.03239438
+        ],
+        "median_opp": 0.05890103598044588,
+        "metric": "sum_excess_period_mlu_BEX_vs_SL3-Cpp_10s",
+        "n": 16,
+        "n_nonzero": 9,
+        "paired_rank_biserial": 0.6,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.12890625,
+        "wilcoxon_stat": 9.0
+      },
+      "n_flips": 1,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "1": {
+          "WIN": 16
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 15
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.697679261565468,
+          0.9984188882772341
+        ],
+        "losses": 1,
+        "n_nontie": 16,
+        "p_exact": 0.000518798828125,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.9375,
+        "wins": 15
+      }
+    },
+    "BEX_vs_SL3-Cpp_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 1,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 1,
+      "B_WIN": 5,
+      "C_LOSS": 0,
+      "C_WIN": 9,
+      "LOSS": 1,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 15,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 15010400652247948712,
+        "hl_boot_ci95": [
+          0.0,
+          0.11491005639011108
+        ],
+        "hodges_lehmann": 0.012398519596845896,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": 0.15407982311593055,
+        "mean_diff_boot_ci95": [
+          -0.05236240764287225,
+          0.4934959247886952
+        ],
+        "mean_opp": 0.33035971025646016,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.03239438
+        ],
+        "median_opp": 0.05890103598044588,
+        "metric": "sum_excess_period_mlu_BEX_vs_SL3-Cpp_60s",
+        "n": 16,
+        "n_nonzero": 9,
+        "paired_rank_biserial": 0.6,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.12890625,
+        "wilcoxon_stat": 9.0
+      },
+      "n_flips": 1,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "1": {
+          "WIN": 16
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 15
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.697679261565468,
+          0.9984188882772341
+        ],
+        "losses": 1,
+        "n_nontie": 16,
+        "p_exact": 0.000518798828125,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.9375,
+        "wins": 15
+      }
+    },
+    "BEX_vs_SL3_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 2,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 4,
+      "C_LOSS": 0,
+      "C_WIN": 10,
+      "LOSS": 0,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 16,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 15680822546298516014,
+        "hl_boot_ci95": [
+          0.0,
+          0.12806785113098557
+        ],
+        "hodges_lehmann": 0.022877640774334504,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": 0.17937512744707373,
+        "mean_diff_boot_ci95": [
+          -0.008898948018648375,
+          0.5066505156753827
+        ],
+        "mean_opp": 0.35689251458760335,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.067471425
+        ],
+        "median_opp": 0.11979712205109062,
+        "metric": "sum_excess_period_mlu_BEX_vs_SL3_10s",
+        "n": 16,
+        "n_nonzero": 9,
+        "paired_rank_biserial": 0.5555555555555556,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.1640625,
+        "wilcoxon_stat": 10.0
+      },
+      "n_flips": 2,
+      "n_rep0_differs_from_maj": 1,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "1": {
+          "WIN": 16
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 15
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.7940927857921772,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 16,
+        "p_exact": 3.0517578125e-05,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 1.0,
+        "wins": 16
+      }
+    },
+    "BEX_vs_SL3_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 2,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 4,
+      "C_LOSS": 0,
+      "C_WIN": 10,
+      "LOSS": 0,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 16,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 5124788215574779885,
+        "hl_boot_ci95": [
+          0.0,
+          0.11921622075832157
+        ],
+        "hodges_lehmann": 0.0188762825,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": 0.16670861182207375,
+        "mean_diff_boot_ci95": [
+          -0.038003248208068365,
+          0.5009778641151469
+        ],
+        "mean_opp": 0.3429884989626034,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.04644018309733802
+        ],
+        "median_opp": 0.11979712205109062,
+        "metric": "sum_excess_period_mlu_BEX_vs_SL3_60s",
+        "n": 16,
+        "n_nonzero": 9,
+        "paired_rank_biserial": 0.5111111111111111,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.203125,
+        "wilcoxon_stat": 11.0
+      },
+      "n_flips": 2,
+      "n_rep0_differs_from_maj": 1,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "1": {
+          "WIN": 16
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 15
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.7940927857921772,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 16,
+        "p_exact": 3.0517578125e-05,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 1.0,
+        "wins": 16
+      }
+    },
+    "BEX_vs_SRLS_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 4,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 7,
+      "C_LOSS": 1,
+      "C_WIN": 4,
+      "LOSS": 1,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 15,
+      "avoided_overload": 1,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 16089091821079469474,
+        "hl_boot_ci95": [
+          0.046928840784143014,
+          0.8739131
+        ],
+        "hodges_lehmann": 0.4307560185706765,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": 0.48042823182823857,
+        "mean_diff_boot_ci95": [
+          0.18823425152667433,
+          0.8155102956082493
+        ],
+        "mean_opp": 0.6579456189687681,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.09661264393770878,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.861512037141353
+        ],
+        "median_opp": 0.274893610437374,
+        "metric": "sum_excess_period_mlu_BEX_vs_SRLS_10s",
+        "n": 16,
+        "n_nonzero": 11,
+        "paired_rank_biserial": 0.9696969696969697,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.001953125,
+        "wilcoxon_stat": 1.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "1": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 15
+        }
+      },
+      "rank1_backslide": 1,
+      "sign_test": {
+        "cp_ci95": [
+          0.697679261565468,
+          0.9984188882772341
+        ],
+        "losses": 1,
+        "n_nontie": 16,
+        "p_exact": 0.000518798828125,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.9375,
+        "wins": 15
+      }
+    },
+    "BEX_vs_SRLS_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 4,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 7,
+      "C_LOSS": 1,
+      "C_WIN": 4,
+      "LOSS": 1,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 15,
+      "avoided_overload": 1,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 17442772186149365463,
+        "hl_boot_ci95": [
+          0.047417498470948005,
+          0.8739131
+        ],
+        "hodges_lehmann": 0.4307560185706765,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": 0.48012473582075665,
+        "mean_diff_boot_ci95": [
+          0.18804127357336395,
+          0.8172883411353561
+        ],
+        "mean_opp": 0.6564046229612862,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.09661264393770878,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.861512037141353
+        ],
+        "median_opp": 0.274893610437374,
+        "metric": "sum_excess_period_mlu_BEX_vs_SRLS_60s",
+        "n": 16,
+        "n_nonzero": 11,
+        "paired_rank_biserial": 0.9696969696969697,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.001953125,
+        "wilcoxon_stat": 1.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "1": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 15
+        }
+      },
+      "rank1_backslide": 1,
+      "sign_test": {
+        "cp_ci95": [
+          0.697679261565468,
+          0.9984188882772341
+        ],
+        "losses": 1,
+        "n_nontie": 16,
+        "p_exact": 0.000518798828125,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.9375,
+        "wins": 15
+      }
+    },
+    "BEX_vs_T2_TCG_Diag_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 3,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 6,
+      "C_LOSS": 1,
+      "C_WIN": 6,
+      "LOSS": 1,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 15,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 6250180568544513697,
+        "hl_boot_ci95": [
+          0.0084507,
+          0.4891367033681588
+        ],
+        "hodges_lehmann": 0.032053340128096325,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": 0.30172639286156,
+        "mean_diff_boot_ci95": [
+          0.050895232892231905,
+          0.6608708722602041
+        ],
+        "mean_opp": 0.47924378000208967,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.019530021022421927,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.19173655210709298
+        ],
+        "median_opp": 0.05890103598044588,
+        "metric": "sum_excess_period_mlu_BEX_vs_T2_TCG_Diag_10s",
+        "n": 16,
+        "n_nonzero": 10,
+        "paired_rank_biserial": 1.0,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.001953125,
+        "wilcoxon_stat": 0.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "1": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 15
+        }
+      },
+      "rank1_backslide": 1,
+      "sign_test": {
+        "cp_ci95": [
+          0.697679261565468,
+          0.9984188882772341
+        ],
+        "losses": 1,
+        "n_nontie": 16,
+        "p_exact": 0.000518798828125,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.9375,
+        "wins": 15
+      }
+    },
+    "BEX_vs_T2_TCG_Diag_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 3,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 6,
+      "C_LOSS": 2,
+      "C_WIN": 5,
+      "LOSS": 2,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 14,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 716779226466276623,
+        "hl_boot_ci95": [
+          0.0,
+          0.4891367033681588
+        ],
+        "hodges_lehmann": 0.028088038707523633,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": 0.29535630973656,
+        "mean_diff_boot_ci95": [
+          0.039692939442428535,
+          0.6499877692628209
+        ],
+        "mean_opp": 0.47163619687708963,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.01279855,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.18262758739266666
+        ],
+        "median_opp": 0.052836016000872024,
+        "metric": "sum_excess_period_mlu_BEX_vs_T2_TCG_Diag_60s",
+        "n": 16,
+        "n_nonzero": 10,
+        "paired_rank_biserial": 0.7818181818181819,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.02734375,
+        "wilcoxon_stat": 6.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 2,
+          "WIN": 14
+        },
+        "1": {
+          "LOSS": 2,
+          "WIN": 14
+        },
+        "2": {
+          "LOSS": 2,
+          "WIN": 14
+        }
+      },
+      "rank1_backslide": 2,
+      "sign_test": {
+        "cp_ci95": [
+          0.6165237631507365,
+          0.9844863961845861
+        ],
+        "losses": 2,
+        "n_nontie": 16,
+        "p_exact": 0.004180908203125,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.875,
+        "wins": 14
+      }
+    },
+    "BEX_vs_T3_SR_CGP_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 3,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 7,
+      "C_LOSS": 0,
+      "C_WIN": 6,
+      "LOSS": 0,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 16,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 11473640408537594898,
+        "hl_boot_ci95": [
+          0.0,
+          0.18490440328091323
+        ],
+        "hodges_lehmann": 0.014575856958229216,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": 0.1551438232655173,
+        "mean_diff_boot_ci95": [
+          -0.08559689580311007,
+          0.5060161187350634
+        ],
+        "mean_opp": 0.33266121040604696,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.007479477499999998,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.07445959602242193
+        ],
+        "median_opp": 0.08688212512771709,
+        "metric": "sum_excess_period_mlu_BEX_vs_T3_SR_CGP_10s",
+        "n": 16,
+        "n_nonzero": 10,
+        "paired_rank_biserial": 0.4909090909090909,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.193359375,
+        "wilcoxon_stat": 14.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "WIN": 16
+        },
+        "1": {
+          "WIN": 16
+        },
+        "2": {
+          "WIN": 16
+        }
+      },
+      "rank1_backslide": 0,
+      "sign_test": {
+        "cp_ci95": [
+          0.7940927857921772,
+          1.0
+        ],
+        "losses": 0,
+        "n_nontie": 16,
+        "p_exact": 3.0517578125e-05,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 1.0,
+        "wins": 16
+      }
+    },
+    "BEX_vs_T3_SR_CGP_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 3,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 0,
+      "B_WIN": 7,
+      "C_LOSS": 1,
+      "C_WIN": 5,
+      "LOSS": 1,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 15,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 9381265469246996030,
+        "hl_boot_ci95": [
+          -0.016571723041770785,
+          0.1772007660717907
+        ],
+        "hodges_lehmann": 0.012778406131898623,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": 0.15197169107801733,
+        "mean_diff_boot_ci95": [
+          -0.08657210455074549,
+          0.5034331949514667
+        ],
+        "mean_opp": 0.32825157821854695,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.063380275
+        ],
+        "median_opp": 0.05506264194252698,
+        "metric": "sum_excess_period_mlu_BEX_vs_T3_SR_CGP_60s",
+        "n": 16,
+        "n_nonzero": 10,
+        "paired_rank_biserial": 0.34545454545454546,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.375,
+        "wilcoxon_stat": 18.0
+      },
+      "n_flips": 0,
+      "n_rep0_differs_from_maj": 0,
+      "per_rep": {
+        "0": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "1": {
+          "LOSS": 1,
+          "WIN": 15
+        },
+        "2": {
+          "LOSS": 1,
+          "WIN": 15
+        }
+      },
+      "rank1_backslide": 1,
+      "sign_test": {
+        "cp_ci95": [
+          0.697679261565468,
+          0.9984188882772341
+        ],
+        "losses": 1,
+        "n_nontie": 16,
+        "p_exact": 0.000518798828125,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.9375,
+        "wins": 15
+      }
+    }
+  },
+  "sensitivity_best_sl_plus_m2": {
+    "BEX_vs_BEST_SL_PLUS_10s": {
+      "A_LOSS": 0,
+      "A_WIN": 1,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 1,
+      "B_WIN": 3,
+      "C_LOSS": 2,
+      "C_WIN": 9,
+      "LOSS": 3,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 13,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 13026674070559991390,
+        "hl_boot_ci95": [
+          0.0,
+          0.09463709608732035
+        ],
+        "hodges_lehmann": 0.010056952925025255,
+        "mean_bex": 0.17751738714052961,
+        "mean_diff": 0.15474507965048095,
+        "mean_diff_boot_ci95": [
+          -0.039350460543747905,
+          0.4854727587362419
+        ],
+        "mean_opp": 0.33226246679101057,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.001434409999999997,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.03353871059144168
+        ],
+        "median_opp": 0.07181474069791852,
+        "metric": "sum_excess_period_mlu_BEX_vs_BEST_SL_PLUS_10s",
+        "n": 16,
+        "n_nonzero": 9,
+        "paired_rank_biserial": 0.6444444444444445,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.09765625,
+        "wilcoxon_stat": 8.0
+      },
+      "n_flips": 2,
+      "n_rep0_differs_from_maj": 1,
+      "per_rep": {
+        "0": {
+          "LOSS": 4,
+          "WIN": 12
+        },
+        "1": {
+          "LOSS": 3,
+          "WIN": 13
+        },
+        "2": {
+          "LOSS": 4,
+          "WIN": 12
+        }
+      },
+      "rank1_backslide": 2,
+      "sign_test": {
+        "cp_ci95": [
+          0.5435434537683882,
+          0.9595262660940541
+        ],
+        "losses": 3,
+        "n_nontie": 16,
+        "p_exact": 0.021270751953125,
+        "p_holm_m2": 0.04254150390625,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.8125,
+        "wins": 13
+      }
+    },
+    "BEX_vs_BEST_SL_PLUS_60s": {
+      "A_LOSS": 0,
+      "A_WIN": 1,
+      "BOTH_FAIL": 0,
+      "B_LOSS": 1,
+      "B_WIN": 3,
+      "C_LOSS": 2,
+      "C_WIN": 9,
+      "LOSS": 3,
+      "N": 16,
+      "OTHER_FAIL": 0,
+      "SELF_FAIL": 0,
+      "TIE": 0,
+      "WIN": 13,
+      "avoided_overload": 0,
+      "created_overload": 0,
+      "excess_paired_stats": {
+        "boot_n": 10000,
+        "boot_seed": 20261224,
+        "boot_sub_seed": 11789309143956375335,
+        "hl_boot_ci95": [
+          0.0,
+          0.06055565118288336
+        ],
+        "hodges_lehmann": 0.0084507,
+        "mean_bex": 0.1762798871405296,
+        "mean_diff": 0.07493133193194265,
+        "mean_diff_boot_ci95": [
+          -0.06598195938113378,
+          0.2769709742516647
+        ],
+        "mean_opp": 0.2512112190724723,
+        "median_bex": 0.04398332092010506,
+        "median_diff": 0.0,
+        "median_diff_boot_ci95": [
+          0.0,
+          0.032451745591441684
+        ],
+        "median_opp": 0.054212116770155576,
+        "metric": "sum_excess_period_mlu_BEX_vs_BEST_SL_PLUS_60s",
+        "n": 16,
+        "n_nonzero": 9,
+        "paired_rank_biserial": 0.37777777777777777,
+        "sign_convention": "opp - bex (>0 favors BEX)",
+        "wilcoxon_method": "exact",
+        "wilcoxon_p": 0.359375,
+        "wilcoxon_stat": 14.0
+      },
+      "n_flips": 2,
+      "n_rep0_differs_from_maj": 1,
+      "per_rep": {
+        "0": {
+          "LOSS": 4,
+          "WIN": 12
+        },
+        "1": {
+          "LOSS": 3,
+          "WIN": 13
+        },
+        "2": {
+          "LOSS": 4,
+          "WIN": 12
+        }
+      },
+      "rank1_backslide": 2,
+      "sign_test": {
+        "cp_ci95": [
+          0.5435434537683882,
+          0.9595262660940541
+        ],
+        "losses": 3,
+        "n_nontie": 16,
+        "p_exact": 0.021270751953125,
+        "p_holm_m2": 0.04254150390625,
+        "p_min_possible": 3.0517578125e-05,
+        "win_rate": 0.8125,
+        "wins": 13
+      }
+    }
+  },
+  "sl2_timing_dispersion": {
+    "10s": {
+      "identical_solution_count": 3,
+      "max_wall_cv_pct": 1.742,
+      "mean_wall_cv_pct": 0.88,
+      "n": 6
+    },
+    "60s": {
+      "identical_solution_count": 2,
+      "max_wall_cv_pct": 12.952,
+      "mean_wall_cv_pct": 2.959,
+      "n": 6
+    }
+  }
+}

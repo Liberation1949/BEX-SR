@@ -1,0 +1,3 @@
+utc,batch,phase,script,cells,cpu_s,wall_s,peak_rss_bytes,peak_rss_MiB,exit_code,status,notes
+2026-12-24T05:13:08.479+00:00,opt01_sl2_eval,run,formal_experiments/scripts/run_opt01_sl2_eval10.py,8,155.046875,156.011521,230748160,220.059,0,OK,"V1.1_amended_opt01,threads=1,cores=[6],monitor=[16]"
+2026-12-24T05:13:10.562+00:00,opt01_sl2_eval,judge,formal_experiments/scripts/run_opt01_sl2_eval10.py,8,2.000000,2.082814,74784768,71.320,0,OK,"V1.1_amended_opt01,independent_score_root"

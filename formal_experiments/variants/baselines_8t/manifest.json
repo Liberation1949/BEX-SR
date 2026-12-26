@@ -1,0 +1,54 @@
+{
+  "diffs": {
+    "adapter.py": "formal_experiments/variants/baselines_8t/adapter.py.diff",
+    "cg.py": "formal_experiments/variants/baselines_8t/cg.py.diff",
+    "steel.py": "formal_experiments/variants/baselines_8t/steel.py.diff",
+    "t3.py": "formal_experiments/variants/baselines_8t/t3.py.diff"
+  },
+  "files": {
+    "adapter.py": {
+      "modified": true,
+      "source_sha256": "a97d0e4c0daab5c98f38da753257e5065e611cd831b9667e3c7e1b6b4a08a2e1",
+      "variant_sha256": "2da12938987ce2d018ea0a55185b899381c772ff8e03bea03fb9c75a5b1b5f17"
+    },
+    "cg.py": {
+      "modified": true,
+      "source_sha256": "f54928ea063a82af07706dd7345f43034a101128d690462ed15fc91c2310d63c",
+      "variant_sha256": "2ce9a3780f8c0eb443cbaddc8d6c2516db1ff66e45fdafecdc981675d79d94e1"
+    },
+    "common.py": {
+      "modified": false,
+      "source_sha256": "0c3939c42f47619cf6e43abf0d5a9215f93b8e6e47a6522ccb8baf0693a566d0",
+      "variant_sha256": "0c3939c42f47619cf6e43abf0d5a9215f93b8e6e47a6522ccb8baf0693a566d0"
+    },
+    "sl3.py": {
+      "modified": false,
+      "source_sha256": "c308f948f08bd517c023ef007793aa574868ec60ff8c52217846705fc0b44295",
+      "variant_sha256": "c308f948f08bd517c023ef007793aa574868ec60ff8c52217846705fc0b44295"
+    },
+    "srls.py": {
+      "modified": false,
+      "source_sha256": "9b9a42c996f3fdd64a75bc07343cc9ca6aca11cb264b43e1a166b63fd04564e0",
+      "variant_sha256": "9b9a42c996f3fdd64a75bc07343cc9ca6aca11cb264b43e1a166b63fd04564e0"
+    },
+    "steel.py": {
+      "modified": true,
+      "source_sha256": "32cc0d2027e4b6e9fec1e944635c8d5e39f229df4fa205a5fa08166038fb2402",
+      "variant_sha256": "bae312671a874ced3f3473b9876b20d36a398f8c656ab8e251b4567be7dd5927"
+    },
+    "t2.py": {
+      "modified": false,
+      "source_sha256": "e54536be4d572c5760d307d46a7a9b3b6174362d502c465be7d36b926e4358a8",
+      "variant_sha256": "e54536be4d572c5760d307d46a7a9b3b6174362d502c465be7d36b926e4358a8"
+    },
+    "t3.py": {
+      "modified": true,
+      "source_sha256": "b021dc8f78674ba9ccf80e38ecdb1431d69fb9ff20d61b1dc8459e766db33ffd",
+      "variant_sha256": "c234b4f290a0480da759a035e35959208569544fe909887b9c1add62f5bfb880"
+    }
+  },
+  "purpose": "Auxiliary 8-thread HiGHS envelope on HeldOut 6 (EXP-S4-B2-AUX8T); 1t main track imports unmodified stage2_method/experiments/baselines/",
+  "source_dir": "stage2_method/experiments/baselines",
+  "variant_dir": "formal_experiments/baselines_8t",
+  "variant_id": "baselines_8t"
+}

@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {
+      "case": "Toy-BC-XB",
+      "orig0_peak": 900000,
+      "orig1_peak": 900000,
+      "ref0_eq_orig0": true,
+      "ref1_eq_orig1": true,
+      "win_eq_orig0": true,
+      "win_peak": 900000
+    },
+    {
+      "case": "setA-01",
+      "orig0_peak": 929384,
+      "orig1_peak": 929384,
+      "ref0_eq_orig0": true,
+      "ref1_eq_orig1": true,
+      "win_eq_orig0": true,
+      "win_peak": 929384
+    }
+  ],
+  "passed": true,
+  "wsl_cpu_s": 0.0708
+}

@@ -1,0 +1,60 @@
+{
+  "build_record": {
+    "binary": "Windows x86_64",
+    "method": "isolated Zig 0.13.0 cache with CPU affinity [6]",
+    "release_success_wall_s": 4.251,
+    "scope": "compiler wall times, not solver CPU charges",
+    "trial_diagnostics": "compiler warnings during libunwind build, exit 0",
+    "trial_failed_wall_approx_s": 10.65,
+    "trial_sandbox": "Unexpected",
+    "trial_success_wall_s": 92.331
+  },
+  "compile": "ziglang 0.13.0 c++ -std=c++20 -O3 -DNDEBUG -fno-rtti -s -shared -DSEARCH",
+  "env": {
+    "BLIS_NUM_THREADS": "1",
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "MKL_NUM_THREADS": "1",
+    "NUMBA_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_DYNAMIC": "FALSE",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "0",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "frozen": {
+    "eval_protocol.py": "cad97b895563",
+    "exact_oracle.py": "61d40253ec68",
+    "model_spec.py": "8a9153539c6d",
+    "verify_stage1.py": "11ee1067d56b"
+  },
+  "gpu": 0,
+  "hardware": "Intel(R) Core(TM) Ultra 9 275HX",
+  "launch_flags": [
+    "-B",
+    "-X",
+    "utf8"
+  ],
+  "observer_core": 16,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "policy": "cold venv launcher plus its interpreter, no solver descendants or warmed JIT, QPC ns; 10 ms samples of simultaneous tree RSS",
+  "python": "python",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "release_dll": "c6f6d1a17879d78f15c070bd40a40f78128ceeaa1d63c6714a9d056f67ebd761",
+  "rss_cap": 34359738368,
+  "stdlib_abi": "cpython-311",
+  "threads": 1,
+  "trial_dll": "8180977d01be9711424cc702bc4091a5953ac52b51bd0ac71fd8a8b9474544d1",
+  "versions": {
+    "highspy": "1.16.1",
+    "numba": "0.68.1",
+    "numpy": "2.4.6",
+    "ortools": "9.15.6755",
+    "psutil": "7.2.2",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0"
+  },
+  "worker_core": 6,
+  "zig_exe": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84"
+}

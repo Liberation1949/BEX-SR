@@ -1,0 +1,38 @@
+--- stage2/cg.py
++++ baselines_8t/cg.py
+@@ -226,7 +226,7 @@
+ 
+     h = hp.Highs()
+     _ok(h.setOptionValue("output_flag", False))
+-    _ok(h.setOptionValue("threads", 1))
++    _ok(h.setOptionValue("threads", int(CONFIG.get("n_threads", 1))))
+     _ok(h.setOptionValue("random_seed", int(CONFIG["seed"])))
+     _ok(h.setOptionValue("mip_rel_gap", 1e-6))
+     _ok(h.setOptionValue("primal_feasibility_tolerance", 1e-8))
+@@ -426,7 +426,7 @@
+ 
+     h = hp.Highs()
+     _ok(h.setOptionValue("output_flag", False))
+-    _ok(h.setOptionValue("threads", 1))
++    _ok(h.setOptionValue("threads", int(CONFIG.get("n_threads", 1))))
+     _ok(h.setOptionValue("random_seed", int(CONFIG["seed"])))
+     _ok(h.setOptionValue("mip_rel_gap", 1e-6))
+     _ok(h.setOptionValue("primal_feasibility_tolerance", 1e-8))
+@@ -577,7 +577,7 @@
+ 
+     h = hp.Highs()
+     _ok(h.setOptionValue("output_flag", False))
+-    _ok(h.setOptionValue("threads", 1))
++    _ok(h.setOptionValue("threads", int(CONFIG.get("n_threads", 1))))
+     _ok(h.setOptionValue("random_seed", int(CONFIG["seed"])))
+     _ok(h.setOptionValue("solver", "simplex"))
+     _ok(h.setOptionValue("primal_feasibility_tolerance", 1e-8))
+@@ -912,7 +912,7 @@
+ 
+         h = hp.Highs()
+         _ok(h.setOptionValue("output_flag", False))
+-        _ok(h.setOptionValue("threads", 1))
++        _ok(h.setOptionValue("threads", int(CONFIG.get("n_threads", 1))))
+         _ok(h.setOptionValue("random_seed", int(CONFIG["seed"])))
+         _ok(h.setOptionValue("solver", "simplex"))
+         _ok(h.setOptionValue("primal_feasibility_tolerance", 1e-8))

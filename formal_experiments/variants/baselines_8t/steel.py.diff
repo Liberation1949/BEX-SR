@@ -1,0 +1,17 @@
+--- stage2/steel.py
++++ baselines_8t/steel.py
+@@ -2,11 +2,12 @@
+ from __future__ import annotations
+ import time
+ import numpy as np
+-from .common import default_paths, evaluate_solution, lex_compare_6dp
++from .common import CONFIG, default_paths, evaluate_solution, lex_compare_6dp
+ from .cg import compute_active_demands, run_diag_cg, run_period_cg_waterfill
+ 
+ 
+-def solve_steel(inst,ecmp,deadline,label):
++def solve_steel(inst,ecmp,deadline,label,n_threads=1):
++    CONFIG['n_threads'] = int(n_threads)
+     T=inst.horizon
+     active_d,_=compute_active_demands(inst,commonguard=True)
+     inc_paths=default_paths(inst)
