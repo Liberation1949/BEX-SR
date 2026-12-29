@@ -6,7 +6,7 @@
 \centering
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
-\caption{Primary confirmatory comparison of BEX (Full) against three pre-registered opponents on Reserved~16 (1~thread, cold start, 3-seed majority vote; family size $m=6$ with Holm--Bonferroni $\alpha=0.05$) and sensitivity comparison against Extended VBS ($m=2$). W/T/L denotes win/tie/loss counts under exact 6-decimal-place (6dp) descending lexicographic comparison; PRR denotes primary-rank (Rank-1) regression count; A/B/C denotes effect-tier split (Tier~A: load $\ge 0.80$; Tier~B: $0.15\le$ load $<0.80$ and gap $\ge 0.01$; Tier~C: remaining tail/small gaps); CP~95\%~CI is the exact Clopper--Pearson interval for win rate; $p_{\mathrm{adj}}$ is the Holm--Bonferroni adjusted exact two-sided sign-test $p$-value; HL denotes the Hodges--Lehmann estimator of paired cumulative period MLU excess difference (opponent minus BEX; positive favors BEX) with 10{,}000-resample bootstrap 95\%~CI; $p_W$ is the exact paired Wilcoxon signed-rank $p$-value.}
+\caption{Primary confirmatory comparison of BEX (Full) against three primary opponents on Test-16 (1~thread, cold start, 3-seed majority vote; family size $m=6$ with Holm--Bonferroni $\alpha=0.05$) and sensitivity comparison against Extended VBS ($m=2$). W/T/L denotes win/tie/loss counts under exact 6-decimal-place (6dp) descending lexicographic comparison; PRR denotes primary-rank (Rank-1) regression count; A/B/C denotes effect-tier split (Tier~A: load $\ge 0.80$; Tier~B: $0.15\le$ load $<0.80$ and gap $\ge 0.01$; Tier~C: remaining tail/small gaps); CP~95\%~CI is the exact Clopper--Pearson interval for win rate; $p_{\mathrm{adj}}$ is the Holm--Bonferroni adjusted exact two-sided sign-test $p$-value; HL denotes the Hodges--Lehmann estimator of paired cumulative period MLU excess difference (opponent minus BEX; positive favors BEX) with 10{,}000-resample bootstrap 95\%~CI; $p_W$ is the exact paired Wilcoxon signed-rank $p$-value.}
 \label{tab:primary}
 \begin{tabular}{@{}lccccccccc@{}}
 \toprule
@@ -16,16 +16,15 @@ BEX (First-Order Only) & 10 s & 16/0/0 & 0 & 0/4/12 (0/0/0) & 1.000 [0.794, 1.00
 BEX (First-Order Only) & 60 s & 16/0/0 & 0 & 0/4/12 (0/0/0) & 1.000 [0.794, 1.000] & 0.00003 & 0.00018 & +0.00000 [0.00000, 0.01482] & 0.438 \\
 SL-3 (C++) & 10 s & 15/0/1 & 0 & 1/5/9 (0/1/0) & 0.938 [0.698, 0.998] & 0.00052 & 0.00208 & +0.01240 [0.00000, 0.10164] & 0.129 \\
 SL-3 (C++) & 60 s & 15/0/1 & 0 & 1/5/9 (0/1/0) & 0.938 [0.698, 0.998] & 0.00052 & 0.00208 & +0.01240 [0.00000, 0.11491] & 0.129 \\
-VBS (Best SL Env.)$^{\dagger}$ & 10 s & 13/0/3 & 2 & 2/2/9 (0/1/2) & 0.812 [0.544, 0.960] & 0.02127 & 0.04254 & +0.01023 [0.00000, 0.14030] & 0.074 \\
-VBS (Best SL Env.)$^{\dagger}$ & 60 s & 13/0/3 & 2 & 2/2/9 (0/1/2) & 0.812 [0.544, 0.960] & 0.02127 & 0.04254 & +0.00845 [0.00000, 0.08520] & 0.359 \\
+VBS$^{\dagger}$ & 10 s & 13/0/3 & 2 & 2/2/9 (0/1/2) & 0.812 [0.544, 0.960] & 0.02127 & 0.04254 & +0.01023 [0.00000, 0.14030] & 0.074 \\
+VBS$^{\dagger}$ & 60 s & 13/0/3 & 2 & 2/2/9 (0/1/2) & 0.812 [0.544, 0.960] & 0.02127 & 0.04254 & +0.00845 [0.00000, 0.08520] & 0.359 \\
 \midrule
-VBS+ (Best SL+ Env.)$^{\ddagger}$ & 10 s & 13/0/3 & 2 & 1/3/9 (0/1/2) & 0.812 [0.544, 0.960] & 0.02127 & 0.04254 & +0.01006 [0.00000, 0.09464] & 0.098 \\
-VBS+ (Best SL+ Env.)$^{\ddagger}$ & 60 s & 13/0/3 & 2 & 1/3/9 (0/1/2) & 0.812 [0.544, 0.960] & 0.02127 & 0.04254 & +0.00845 [0.00000, 0.06056] & 0.359 \\
+VBS+$^{\ddagger}$ & 10 s & 13/0/3 & 2 & 1/3/9 (0/1/2) & 0.812 [0.544, 0.960] & 0.02127 & 0.04254 & +0.01006 [0.00000, 0.09464] & 0.098 \\
+VBS+$^{\ddagger}$ & 60 s & 13/0/3 & 2 & 1/3/9 (0/1/2) & 0.812 [0.544, 0.960] & 0.02127 & 0.04254 & +0.00845 [0.00000, 0.06056] & 0.359 \\
 \bottomrule
 \end{tabular}
 \par\smallskip\footnotesize
-\noindent Note: Zero failures ($0$ infeasible, $0$ timeouts, $0$ zero-volume violations) occurred across all comparisons. $^{\dagger}$Virtual Best Solver (VBS; labeled \emph{Best SL Envelope} in Fig.~\ref{fig:main_comp}) takes the post-hoc per-instance best vector among SL-1, SL-2, and SL-3 (Py). $^{\ddagger}$Extended VBS (VBS+; \emph{Best SL+ Envelope}) adds SL-3 (C++); sensitivity family $m=2$ uses Holm adjustment across 10~s and 60~s. All continuous $p_W > 0.05$, so no statistically significant continuous MLU-sum reduction is claimed against these three opponents. Against BEX (First-Order Only), 5 of 16 wins at 60~s occur directly at Rank~1 despite 0 Tier-A ($\ge 0.80$) wins.
-\primaryContext
+\noindent Note: Zero failures ($0$ infeasible, $0$ timeouts, $0$ zero-volume violations) occurred across all comparisons. $^{\dagger}$Virtual Best Solver (VBS) takes the post-hoc per-instance best vector among SL-1, SL-2, and SL-3 (Py). $^{\ddagger}$Extended VBS (VBS+) adds SL-3 (C++); sensitivity family $m=2$ uses Holm adjustment across 10~s and 60~s. All continuous $p_W > 0.05$, so no statistically significant continuous MLU-sum reduction is claimed against these three opponents. Against BEX (First-Order Only), 5 of 16 wins at 60~s occur directly at Rank~1 despite 0 Tier-A ($\ge 0.80$) wins.
 \end{table}
 }
 
@@ -34,7 +33,7 @@ VBS+ (Best SL+ Env.)$^{\ddagger}$ & 60 s & 13/0/3 & 2 & 1/3/9 (0/1/2) & 0.812 [0
 \centering
 \scriptsize
 \setlength{\tabcolsep}{2.8pt}
-\caption{Complete 14-method evaluation ledger on Reserved~16 (1~thread, cold start, zero silent omissions; all 12 frozen solvers plus both post-hoc VBS envelopes). W/T/L reports BEX (Full) vs.\ row method under 3-seed majority vote; PRR counts primary-rank (Rank-1) regressions; Excess is the unrounded cumulative period MLU excess over certified physical MCF bounds (sum over 16 instances, seed~0); Edits (Sat.) reports total directed-segment edits and number of instances saturating at least one boundary budget $\kappa_t$; Wall (RSS) uses the same seed and gives total cold-start wall-clock seconds across 16 instances and peak resident set size in MiB (serial sum across constituent solvers for VBS/VBS+).}
+\caption{Fourteen-method benchmark summary on Test-16 (1~thread, cold start; all 12 online solvers plus both post-hoc VBS envelopes). W/T/L reports BEX (Full) vs.\ row method under 3-seed majority vote; PRR counts primary-rank (Rank-1) regressions; Excess is the unrounded cumulative period MLU excess over certified physical MCF bounds (sum over 16 instances, seed~0); Edits (Sat.) reports total directed-segment edits and number of instances saturating at least one boundary budget $\kappa_t$; Wall (RSS) uses the same seed and gives total cold-start wall-clock seconds across 16 instances and peak resident set size in MiB (serial sum across constituent solvers for VBS/VBS+).}
 \label{tab:four_eyes}
 \begin{tabular}{@{}lcccccccccc@{}}
 \toprule
@@ -69,37 +68,37 @@ Extended VBS (VBS+) & 13/0/3 & 2 & 5.1696 & 1,084 (3) & 457.2 (632.6) & 13/0/3 &
 \centering
 \scriptsize
 \setlength{\tabcolsep}{3.2pt}
-\caption{Partner policies ($2$ on-arc rules $\times$ $2$ controls) for Factor~A (blocked-arc contributor targeting) and a within-arc test of Factor~B (descending flow $x$ vs. uniform sampling) on Reserved~16 (10~s, 1~thread, WSL2~\texttt{g++~13.3.0}) and synthetic vertex-disjoint multi-corridor instances (36 instances, 1~s). $p_{\mathrm{adj}}$ applies Holm--Bonferroni correction across the four confirmatory Factor~A contrasts ($m=4$); Class-6 reports the fraction of instances where BEX (Full) beats BEX (First-Order Only) in which both BEX (Full) and Blocked-Arc Random beat the placebo; Mut.~Blocked / Indep.\ decomposes committed two-row moves into mutually blocked pairs and independently improving partner commits; Discovery Rate is mutually blocked commits divided by partner searches ($\mathrm{mb}/\mathrm{ss}$); Sum (Mean) reports cumulative period MLU excess summed across 16 instances per seed (per-instance mean) for Reserved~16.}
+\caption{Partner policies ($2$ on-arc rules $\times$ $2$ controls) for Factor~A (blocked-arc contributor targeting) and a within-arc test of Factor~B (descending flow $x$ vs. uniform sampling) on Test-16 (10~s, 1~thread, WSL2~\texttt{g++~13.3.0}) and Corridor-36 (36 disjoint multi-corridor instances, 1~s). $p_{\mathrm{adj}}$ applies Holm--Bonferroni correction across the four Factor~A contrasts ($m=4$); Mut.~Blocked / Indep.\ decomposes committed two-row moves into mutually blocked pairs and independently improving partner commits; Discovery Rate is mutually blocked commits divided by partner searches ($\mathrm{mb}/\mathrm{ss}$); Sum (Mean) reports cumulative period MLU excess summed across 16 instances per seed (per-instance mean) on Test-16.}
 \label{tab:placebo}
-\begin{tabular}{@{}lcccccc@{}}
+\begin{tabular}{@{}lccccc@{}}
 \toprule
-Suite \& Contrast / Variant & Maj-3 W/T/L & Pooled W/T/L & Exact $p$ & $p_{\mathrm{adj}}$ ($m{=}4$) & Class-6 & Role \\
+Suite \& Contrast / Variant & Maj-3 W/T/L & Pooled W/T/L & Exact $p$ & $p_{\mathrm{adj}}$ ($m{=}4$) & Role \\
 \midrule
-R16: Full vs.\ Non-Blocking-Arc & 16/0/0 & 46/0/2 & $3.05\times 10^{-5}$ & 0.00012 & 15/16 & Factor~A: supported \\
-R16: Full vs.\ Random Same-Period & 16/0/0 & 45/0/3 & $3.05\times 10^{-5}$ & 0.00012 & 14/16 & Factor~A: supported \\
-R16: Blk.-Arc Rnd.\ vs.\ Non-Blocking-Arc & 15/0/1 & 44/0/4 & 0.00052 & 0.00104 & --- & Factor~A: supported \\
-R16: Blk.-Arc Rnd.\ vs.\ Random Same-Period & 14/0/2 & 41/0/7 & 0.00418 & 0.00418 & --- & Factor~A: supported \\
-R16: Full vs.\ Blk.-Arc Rnd. & 7/1/8 & 20/3/25 & 1.00000 & --- & --- & B: no gain detected \\
-R16: Full vs.\ Floor-Skip Disabled$^{\dagger}$ & 9/3/4 & 9/3/4 & 0.26685 & --- & --- & Heuristic coupling \\
+Test-16: Full vs.\ Non-Blocking-Arc & 16/0/0 & 46/0/2 & $3.05\times 10^{-5}$ & 0.00012 & Factor~A: supported \\
+Test-16: Full vs.\ Random Same-Period & 16/0/0 & 45/0/3 & $3.05\times 10^{-5}$ & 0.00012 & Factor~A: supported \\
+Test-16: Blk.-Arc Rnd.\ vs.\ Non-Blocking-Arc & 15/0/1 & 44/0/4 & 0.00052 & 0.00104 & Factor~A: supported \\
+Test-16: Blk.-Arc Rnd.\ vs.\ Random Same-Period & 14/0/2 & 41/0/7 & 0.00418 & 0.00418 & Factor~A: supported \\
+Test-16: Full vs.\ Blk.-Arc Rnd. & 7/1/8 & 20/3/25 & 1.00000 & --- & B: no gain detected \\
+Test-16: Full vs.\ Floor-Skip Disabled$^{\dagger}$ & 9/3/4 & 9/3/4 & 0.26685 & --- & Heuristic coupling \\
 \midrule
-Synth36: Full vs.\ Non-Blocking-Arc & 36/0/0 & 108/0/0 & $2.91\times 10^{-11}$ & $1.16\times 10^{-10}$ & 36/36 & Factor~A: supported \\
-Synth36: Full vs.\ Random Same-Period & 36/0/0 & 108/0/0 & $2.91\times 10^{-11}$ & $1.16\times 10^{-10}$ & 36/36 & Factor~A: supported \\
-Synth36: Blk.-Arc Rnd.\ vs.\ Non-Blocking-Arc & 36/0/0 & 108/0/0 & $2.91\times 10^{-11}$ & $1.16\times 10^{-10}$ & --- & Factor~A: supported \\
-Synth36: Blk.-Arc Rnd.\ vs.\ Random Same-Period & 36/0/0 & 108/0/0 & $2.91\times 10^{-11}$ & $1.16\times 10^{-10}$ & --- & Factor~A: supported \\
-Synth36: Full vs.\ Blk.-Arc Rnd. & 3/30/3 & 11/86/11 & 1.00000 & --- & --- & B: no gain detected \\
+Corridor-36: Full vs.\ Non-Blocking-Arc & 36/0/0 & 108/0/0 & $2.91\times 10^{-11}$ & $1.16\times 10^{-10}$ & Factor~A: supported \\
+Corridor-36: Full vs.\ Random Same-Period & 36/0/0 & 108/0/0 & $2.91\times 10^{-11}$ & $1.16\times 10^{-10}$ & Factor~A: supported \\
+Corridor-36: Blk.-Arc Rnd.\ vs.\ Non-Blocking-Arc & 36/0/0 & 108/0/0 & $2.91\times 10^{-11}$ & $1.16\times 10^{-10}$ & Factor~A: supported \\
+Corridor-36: Blk.-Arc Rnd.\ vs.\ Random Same-Period & 36/0/0 & 108/0/0 & $2.91\times 10^{-11}$ & $1.16\times 10^{-10}$ & Factor~A: supported \\
+Corridor-36: Full vs.\ Blk.-Arc Rnd. & 3/30/3 & 11/86/11 & 1.00000 & --- & B: no gain detected \\
 \midrule
-\multicolumn{7}{@{}l}{\textbf{White-box mechanism counts (Reserved~16, 10~s; per-instance mean excess in parentheses)}} \\
-\textit{Variant} & \multicolumn{2}{c}{\textit{Mut. Blocked / Indep. (Indep. \%)}} & \multicolumn{2}{c}{\textit{Discovery Rate ($\mathrm{mb}/\mathrm{ss}$)}} & \multicolumn{2}{c}{\textit{Sum (Mean) Excess}} \\
-\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
-BEX (Full) & \multicolumn{2}{c}{624 / 356 (36.33\%)} & \multicolumn{2}{c}{0.031155} & \multicolumn{2}{c}{2.8403 (0.1775)} \\
-Blocked-Arc Random Partner & \multicolumn{2}{c}{1,959 / 1,172 (37.43\%)} & \multicolumn{2}{c}{0.032338} & \multicolumn{2}{c}{2.7306 (0.1707)} \\
-Non-Blocking-Arc Partner & \multicolumn{2}{c}{52 / 528 (91.03\%)} & \multicolumn{2}{c}{0.000836} & \multicolumn{2}{c}{2.6320 (0.1645)} \\
-Random Same-Period Partner & \multicolumn{2}{c}{16 / 551 (97.18\%)} & \multicolumn{2}{c}{0.000257} & \multicolumn{2}{c}{2.7577 (0.1724)} \\
-BEX (Floor-Skip Disabled) & \multicolumn{2}{c}{464 / 220 (32.16\%)} & \multicolumn{2}{c}{0.037236} & \multicolumn{2}{c}{2.4956 (0.1560)} \\
+\multicolumn{6}{@{}l}{\textbf{White-box mechanism counts (Test-16, 10~s; per-instance mean excess in parentheses)}} \\
+\textit{Variant} & \multicolumn{2}{c}{\textit{Mut. Blocked / Indep. (Indep. \%)}} & \multicolumn{2}{c}{\textit{Discovery Rate ($\mathrm{mb}/\mathrm{ss}$)}} & \textit{Sum (Mean) Excess} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-6}
+BEX (Full) & \multicolumn{2}{c}{624 / 356 (36.33\%)} & \multicolumn{2}{c}{0.031155} & 2.8403 (0.1775) \\
+Blocked-Arc Random Partner & \multicolumn{2}{c}{1,959 / 1,172 (37.43\%)} & \multicolumn{2}{c}{0.032338} & 2.7306 (0.1707) \\
+Non-Blocking-Arc Partner & \multicolumn{2}{c}{52 / 528 (91.03\%)} & \multicolumn{2}{c}{0.000836} & 2.6320 (0.1645) \\
+Random Same-Period Partner & \multicolumn{2}{c}{16 / 551 (97.18\%)} & \multicolumn{2}{c}{0.000257} & 2.7577 (0.1724) \\
+BEX (Floor-Skip Disabled) & \multicolumn{2}{c}{464 / 220 (32.16\%)} & \multicolumn{2}{c}{0.037236} & 2.4956 (0.1560) \\
 \bottomrule
 \end{tabular}
 \par\smallskip\footnotesize
-\noindent Note: R16 denotes Reserved~16; Synth36 denotes the 36 synthetic vertex-disjoint multi-corridor instances ($C\in\{6,10,16\}$, 4 regimes, 3 seeds; $0.00\%$ non-outage overlap, $0.94\%$ outage-regime overlap, $0.32\%$ overall; searches per blocked event relative to Full, $0.828$ for non-blocking/random controls vs.\ $1.006$ for Blk.-Arc Rnd.). Protocol integrity checks on R16 all passed ($0$ hot-arc picks, $0$ same-period fallbacks, $0.84\%$ overlap, search ratios relative to Full $\in[0.993, 1.004]$). $^{\dagger}$All placebo variants ran in WSL2 \texttt{g++~13.3.0} without the Windows cold-start wrapper; Floor-Skip Disabled ran a single deterministic seed ($n=16$, not 3-seed pooled $n=48$). The $0.1609$ difference between Floor-Skip Disabled ($2.4956$) and Windows No Certification ($2.6565$) originates entirely from the 10~s-capped instance setB-04 ($0.3996$ vs.\ $0.5605$).
+\noindent Note: Corridor-36 denotes the 36 synthetic vertex-disjoint multi-corridor instances ($C\in\{6,10,16\}$, 4 regimes, 3 seeds; $0.00\%$ non-outage overlap, $0.94\%$ outage-regime overlap, $0.32\%$ overall; searches per blocked event relative to Full, $0.828$ for non-blocking/random controls vs.\ $1.006$ for Blk.-Arc Rnd.). Sanity checks on Test-16 all passed ($0$ hot-arc picks, $0$ same-period fallbacks, $0.84\%$ overlap, search ratios relative to Full $\in[0.993, 1.004]$). $^{\dagger}$All partner-policy and floor-skip ablation variants ran in WSL2 \texttt{g++~13.3.0} without the Windows cold-start wrapper; Floor-Skip Disabled ran a single deterministic seed ($n=16$, not 3-seed pooled $n=48$). Cross-platform sensitivity details appear in Appendix~D.
 \end{table}
 }
 
@@ -108,7 +107,7 @@ BEX (Floor-Skip Disabled) & \multicolumn{2}{c}{464 / 220 (32.16\%)} & \multicolu
 \centering
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
-\caption{Empirical non-asymptotic power-law scaling exponents $b$ from log--log OLS fits $T(N)=aN^b$ (and $\mathrm{RSS}(N)=aN^b$ for peak memory) across all 32 Orange instances (60~s, 1~thread, seed~0; combining historical development runs for the 16 development instances with frozen-protocol runs for Reserved~16; $N=mT\in[160, 60{,}432]$). Values are empirical domain summaries and must \emph{not} be interpreted as worst-case asymptotic complexity bounds (see Section~\ref{sec:complexity} for the $\Theta(2^s)$ call count on admitted diamond chains with $s\le61$).}
+\caption{Empirical non-asymptotic power-law scaling exponents $b$ from log--log OLS fits $T(N)=aN^b$ (and $\mathrm{RSS}(N)=aN^b$ for peak memory) across all 32 Orange instances (60~s, 1~thread, seed~0; combining historical development runs for the 16 development instances with frozen-protocol runs for Test-16; $N=mT\in[160, 60{,}432]$). Values are empirical domain summaries and do not represent worst-case asymptotic complexity bounds (see Section~\ref{sec:complexity} for the $\Theta(2^s)$ call count on admitted diamond chains with $s\le61$).}
 \label{tab:scaling}
 \begin{tabular}{@{}lcccccc@{}}
 \toprule
@@ -131,20 +130,20 @@ Myopic Path CG (T3) & 0.695 [0.423, 0.968] (0.476) & 1.471 (0.982) & 0.278 (0.56
 \centering
 \scriptsize
 \setlength{\tabcolsep}{4pt}
-\caption{Exposure sub-cohort sensitivity of BEX (Full) win/tie/loss counts (60~s, 1~thread, 3-seed majority vote; identical counts hold at 10~s for all five listed opponents). Primary-rank regressions (PRR) are shown in parentheses. $^{\dagger}$Strict lower-exposure ($n_{\mathrm{inst}}=6$: setA-08, 12, 18 and setB-04, 06, 08) has minimum exact two-sided sign-test $p_{\min}=0.03125 > 0.05/6$, making it mathematically unreachable at Holm step~1; it is reported strictly descriptively.}
+\caption{Exposure sub-cohort sensitivity of BEX (Full) win/tie/loss counts (60~s, 1~thread, 3-seed majority vote; identical counts hold at 10~s for all five listed opponents). Primary-rank regressions (PRR) are shown in parentheses. $^{\dagger}$Uninspected 6 ($n_{\mathrm{inst}}=6$: setA-08, 12, 18 and setB-04, 06, 08) has minimum exact two-sided sign-test $p_{\min}=0.03125 > 0.05/6$, making it mathematically unreachable at Holm step~1; it is reported strictly descriptively.}
 \label{tab:supp_cohorts}
 \begin{tabular}{@{}lcccccc@{}}
 \toprule
 Sub-Cohort & $n_{\mathrm{inst}}$ & vs.\ SL-3 (C++) & vs.\ First-Order & vs.\ SL-2 & vs.\ VBS & vs.\ VBS+ \\
 \midrule
-Reserved (full cohort) & 16 & 15/0/1 (0) & 16/0/0 (0) & 13/0/3 (2) & 13/0/3 (2) & 13/0/3 (2) \\
-Eval (setA even) & 10 & 10/0/0 (0) & 10/0/0 (0) & 8/0/2 (2) & 8/0/2 (2) & 8/0/2 (2) \\
-HeldOut (setB even) & 6 & 5/0/1 (0) & 6/0/0 (0) & 5/0/1 (0) & 5/0/1 (0) & 5/0/1 (0) \\
-Strict lower-exposure$^{\dagger}$ & 6 & 5/0/1 (0) & 6/0/0 (0) & 5/0/1 (0) & 5/0/1 (0) & 5/0/1 (0) \\
-Reserved excl.\ setB-02 & 15 & 14/0/1 (0) & 15/0/0 (0) & 12/0/3 (2) & 12/0/3 (2) & 12/0/3 (2) \\
-Reserved excl.\ setB-12 & 15 & 14/0/1 (0) & 15/0/0 (0) & 12/0/3 (2) & 12/0/3 (2) & 12/0/3 (2) \\
-Reserved excl.\ setB-02 \& 12 & 14 & 13/0/1 (0) & 14/0/0 (0) & 11/0/3 (2) & 11/0/3 (2) & 11/0/3 (2) \\
-Reserved excl.\ diag-exposed & 7 & 6/0/1 (0) & 7/0/0 (0) & 6/0/1 (0) & 6/0/1 (0) & 6/0/1 (0) \\
+Test-16 (all) & 16 & 15/0/1 (0) & 16/0/0 (0) & 13/0/3 (2) & 13/0/3 (2) & 13/0/3 (2) \\
+SetA-10 (setA even) & 10 & 10/0/0 (0) & 10/0/0 (0) & 8/0/2 (2) & 8/0/2 (2) & 8/0/2 (2) \\
+SetB-6 (setB even) & 6 & 5/0/1 (0) & 6/0/0 (0) & 5/0/1 (0) & 5/0/1 (0) & 5/0/1 (0) \\
+Uninspected 6$^{\dagger}$ & 6 & 5/0/1 (0) & 6/0/0 (0) & 5/0/1 (0) & 5/0/1 (0) & 5/0/1 (0) \\
+Test-16 excl.\ setB-02 & 15 & 14/0/1 (0) & 15/0/0 (0) & 12/0/3 (2) & 12/0/3 (2) & 12/0/3 (2) \\
+Test-16 excl.\ setB-12 & 15 & 14/0/1 (0) & 15/0/0 (0) & 12/0/3 (2) & 12/0/3 (2) & 12/0/3 (2) \\
+Test-16 excl.\ setB-02 \& 12 & 14 & 13/0/1 (0) & 14/0/0 (0) & 11/0/3 (2) & 11/0/3 (2) & 11/0/3 (2) \\
+Test-16 excl.\ diag-exposed & 7 & 6/0/1 (0) & 7/0/0 (0) & 6/0/1 (0) & 6/0/1 (0) & 6/0/1 (0) \\
 \bottomrule
 \end{tabular}
 \par\smallskip\footnotesize
@@ -157,7 +156,7 @@ Reserved excl.\ diag-exposed & 7 & 6/0/1 (0) & 7/0/0 (0) & 6/0/1 (0) & 6/0/1 (0)
 \centering
 \scriptsize
 \setlength{\tabcolsep}{4pt}
-\caption{Heavy-4 benchmark results at 300~s cold-start limit (1~thread; setA-20, setB-08, setB-10, setB-12; all 12 frozen methods plus VBS/VBS+, zero failures). W/T/L shows BEX (Full) vs.\ row method (3-seed majority where replicated; $^{\dagger}$SL-3 (Py) ran seed~0 only at 300~s). Excess, Edits, and serial Wall (RSS) use seed~0. BEX (Full) reference values: Excess~$=1.38410$, Edits~$=400$, Wall~$=80.57$~s, PRR~$=0$.}
+\caption{Results on the 4 largest instances at 300~s cold-start limit (1~thread; setA-20, setB-08, setB-10, setB-12; all 12 frozen methods plus VBS/VBS+, zero failures). W/T/L shows BEX (Full) vs.\ row method (3-seed majority where replicated; $^{\dagger}$SL-3 (Py) ran seed~0 only at 300~s). Excess, Edits, and serial Wall (RSS) use seed~0. BEX (Full) reference values: Excess~$=1.38410$, Edits~$=400$, Wall~$=80.57$~s, PRR~$=0$.}
 \label{tab:supp_heavy}
 \begin{tabular}{@{}lcccccc@{}}
 \toprule
@@ -190,7 +189,7 @@ Extended VBS (VBS+) & 3/0/1 & 0 & 1/1/1 (0/0/1) & 2.97120 & 113 & 305.10 (649.0)
 \centering
 \scriptsize
 \setlength{\tabcolsep}{4pt}
-\caption{Auxiliary 8-thread evaluation on HeldOut~6 (strictly separate from the 1-thread primary protocol; 60~s seed~0 metrics shown alongside 10~s/60~s W/T/L of BEX vs.\ row method). BEX (Full) and SL-3 (C++) run 1 native thread internally even inside the 8-thread envelope.}
+\caption{Auxiliary 8-thread evaluation on SetB-6 (strictly separate from the 1-thread primary protocol; 60~s seed~0 metrics shown alongside 10~s/60~s W/T/L of BEX vs.\ row method). BEX (Full) and SL-3 (C++) run 1 native thread internally even inside the 8-thread envelope.}
 \label{tab:supp_8t}
 \begin{tabular}{@{}lccccc@{}}
 \toprule
@@ -214,11 +213,11 @@ Lex. LS --- C++ (SL-3 C++) (1t native) & 107.33 & 105.13 & 3.74050 & 3.74050 & 5
 \centering
 \scriptsize
 \setlength{\tabcolsep}{4pt}
-\caption{Descriptive ALL~32 panorama merging the 16 historically exposed development instances (seed~0) with Reserved~16 (3-seed majority vote). All 14 methods (12 frozen + 2 VBS envelopes) are listed. \emph{Never} used for confirmatory $p$-values.}
+\caption{Descriptive Orange-32 panorama merging the 16 historically exposed development instances (seed~0) with Test-16 (3-seed majority vote). All 14 methods (12 frozen + 2 VBS envelopes) are listed. \emph{Never} used for confirmatory $p$-values.}
 \label{tab:supp_all32}
 \begin{tabular}{@{}lcccccc@{}}
 \toprule
-Method & Dev. Set (16, 10~s) & Reserved (16, 10~s) & ALL 32 (10~s) & Dev. Set (16, 60~s) & Reserved (16, 60~s) & ALL 32 (60~s) \\
+Method & Dev-16 (10~s) & Test-16 (10~s) & Orange-32 (10~s) & Dev-16 (60~s) & Test-16 (60~s) & Orange-32 (60~s) \\
 \midrule
 Default ECMP & 16/0/0 & 16/0/0 & 32/0/0 & 16/0/0 & 16/0/0 & 32/0/0 \\
 Diagonal LP (T2) & 15/0/1 & 15/0/1 & 30/0/2 & 15/0/1 & 14/0/2 & 29/0/3 \\
@@ -247,7 +246,7 @@ Extended VBS (VBS+) & 14/0/2 & 13/0/3 & 27/0/5 & 14/0/2 & 13/0/3 & 27/0/5 \\
 \centering
 \scriptsize
 \setlength{\tabcolsep}{4pt}
-\caption{Complete ledger of all 16 cross-seed lexicographic outcome flips on Reserved~16 (10~s and 60~s, 1~thread; BEX (Full) vs.\ row opponent across seeds 0, 1, and 2). Seven rows across two instances (setA-20 and setB-12) show seed~0 disagreeing with the 3-seed majority vote.}
+\caption{Complete ledger of all 16 cross-seed lexicographic outcome flips on Test-16 (10~s and 60~s, 1~thread; BEX (Full) vs.\ row opponent across seeds 0, 1, and 2). Seven rows across two instances (setA-20 and setB-12) show seed~0 disagreeing with the 3-seed majority vote.}
 \label{tab:supp_flips}
 \begin{tabular}{@{}lcccccccccc@{}}
 \toprule
@@ -281,11 +280,11 @@ setB-10 & 60~s & Extended VBS (VBS+) & WIN & WIN & LOSS & WIN & No & 11 & +15,60
 \centering
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
-\caption{Post-evaluation exploratory timing stability re-check for SL-2 on cap-hitting Eval~10 instances (setA-10, setA-16; protocol amendment V1.1, strictly isolated from the frozen 904-run matrix; 157.047~CPU-s separate budget). Combines read-only frozen seed~0 with two fresh cold-start repeats (1 and 2). Zero of four BEX-vs.-SL-2 majority-vote outcomes flip.}
+\caption{Post-evaluation exploratory timing stability re-check for SL-2 on cap-hitting SetA-10 instances (setA-10, setA-16; isolated exploratory batch; 157.047~CPU-s separate budget). Combines read-only frozen seed~0 with two fresh cold-start repeats (1 and 2). Zero of four BEX-vs.-SL-2 majority-vote outcomes flip.}
 \label{tab:supp_opt01}
 \begin{tabular}{@{}lccccccccc@{}}
 \toprule
-Inst. & Arm & Rep & Prov. & Wall (s) & CV\% & Rank-1 tick & Excess & Edits & BEX vs.\ SL-2 \\
+Inst. & Arm & Seed & Prov. & Wall (s) & CV\% & Rank-1 tick & Excess & Edits & BEX vs.\ SL-2 \\
 \midrule
 setA-10 & 10~s & 0 & V1.0 & 7.314 & 27.817\% & 75,000 & 0.017296 & 0 & WIN \\
 setA-10 & 10~s & 1 & V1.1 & 5.217 & 27.817\% & 73,913 & 0.015122 & 0 & WIN \\
@@ -302,7 +301,7 @@ setA-16 & 60~s & 2 & V1.1 & 59.159 & 0.001\% & 48,361 & 0.013661 & 6 & LOSS \\
 \bottomrule
 \end{tabular}
 \par\smallskip\footnotesize
-\noindent Note: Across all 4 (instance, arm) groups, zero majority-vote flips relative to the frozen baseline run and distinct solution hashes relative to seed~0 across repeats~1--2 were observed, confirming HiGHS path/wall-clock sensitivity without changing any majority-vote W/T/L outcome across these four groups. Prov.\ = provenance version; L/L/W = Loss/Loss/Win across repeats~0, 1, 2. BEX (Zero-Edit) yields identical WIN/WIN/WIN (setA-10) and LOSS/LOSS/LOSS (setA-16). On HeldOut~6 (frozen V1.0 repeats), SL-2 kept identical tick vectors on $3/6$ (10~s, max CV $1.74\%$) and $2/6$ (60~s, max CV $12.95\%$) instances; setB-04 10~s shifted L/L/W (majority remains LOSS; 60~s is L/L/L).
+\noindent Note: Across all 4 (instance, arm) groups, zero majority-vote flips relative to the frozen baseline run and distinct solution hashes relative to seed~0 across repeats~1--2 were observed, confirming HiGHS path/wall-clock sensitivity without changing any majority-vote W/T/L outcome across these four groups. Prov.\ = provenance version; L/L/W = Loss/Loss/Win across repeats~0, 1, 2. BEX (Zero-Edit) yields identical WIN/WIN/WIN (setA-10) and LOSS/LOSS/LOSS (setA-16). On SetB-6 (frozen V1.0 repeats), SL-2 kept identical tick vectors on $3/6$ (10~s, max CV $1.74\%$) and $2/6$ (60~s, max CV $12.95\%$) instances; setB-04 10~s shifted L/L/W (majority remains LOSS; 60~s is L/L/L).
 \end{table}
 }
 
@@ -311,7 +310,7 @@ setA-16 & 60~s & 2 & V1.1 & 59.159 & 0.001\% & 48,361 & 0.013661 & 6 & LOSS \\
 \centering
 \scriptsize
 \setlength{\tabcolsep}{4pt}
-\caption{External reference under non-matched conditions against the best published MLU across 53 Orange ROADEF/EURO~2026 Sprint teams on Eval~10 (different wall budgets, hardware, and checker precision; \emph{not} an equal-time speed comparison). Values show signed Rank-1 tick gaps above the Sprint best (1 tick $= 10^{-6}$).}
+\caption{External reference under non-matched conditions against the best published MLU across 53 Orange ROADEF/EURO~2026 Sprint teams on SetA-10 (different wall budgets, hardware, and checker precision; \emph{not} an equal-time speed comparison). Values show signed Rank-1 tick gaps above the Sprint best (1 tick $= 10^{-6}$).}
 \label{tab:supp_sprint}
 \begin{tabular}{@{}lccccccc@{}}
 \toprule
@@ -330,7 +329,7 @@ setA-20 & 991,312 & 0 & 0 & 0 & 0 & 0 & 0 \\
 \bottomrule
 \end{tabular}
 \par\smallskip\footnotesize
-\noindent Note: At both 10~s and 60~s, BEX (Full) matches or sits within $+1$ micro-unit of the 53-team Sprint best on 8/10 Eval~10 instances, trailing only on setA-04 ($+4{,}435$) and setA-16 ($+56{,}148$).
+\noindent Note: At both 10~s and 60~s, BEX (Full) matches or sits within $+1$ micro-unit of the 53-team Sprint best on 8/10 SetA-10 instances, trailing only on setA-04 ($+4{,}435$) and setA-16 ($+56{,}148$).
 \end{table}
 }
 
@@ -339,7 +338,7 @@ setA-20 & 991,312 & 0 & 0 & 0 & 0 & 0 & 0 \\
 \centering
 \scriptsize
 \setlength{\tabcolsep}{4pt}
-\caption{Per-instance replication of the unpinned floor-skip heuristic coupling on Reserved~16 (10~s, 1~thread, WSL2~\texttt{g++~13.3.0}): BEX (Full) vs.\ BEX (Floor-Skip Disabled). Positive excess or peak differences indicate degradation caused by the unpinned heuristic skip.}
+\caption{Per-instance replication of the unpinned floor-skip heuristic coupling on Test-16 (10~s, 1~thread, WSL2~\texttt{g++~13.3.0}): BEX (Full) vs.\ BEX (Floor-Skip Disabled). Positive excess or peak differences indicate degradation caused by the unpinned heuristic skip.}
 \label{tab:supp_floorskip}
 \begin{tabular}{@{}lccccccc@{}}
 \toprule
@@ -373,7 +372,7 @@ setB-12 & WIN & 28 & 629,742 & 629,742 & 0.25800 & 0.25800 & 217,449 \\
 \centering
 \scriptsize
 \setlength{\tabcolsep}{4pt}
-\caption{Budget and certification counterfactual contrasts for BEX (Full) on Reserved~16 (1~thread, seed~0, Windows cold start). Sign convention for paired cumulative period MLU excess difference: opponent minus BEX (negative means opponent achieves lower excess). Unbounded Budget ($\kappa_t=\infty$) is a counterfactual reference, not a proved global lower bound.}
+\caption{Budget and certification counterfactual contrasts for BEX (Full) on Test-16 (1~thread, seed~0, Windows cold start). Sign convention for paired cumulative period MLU excess difference: opponent minus BEX (negative means opponent achieves lower excess). Unbounded Budget ($\kappa_t=\infty$) is a counterfactual reference, not a proved global lower bound.}
 \label{tab:supp_budget}
 \begin{tabular}{@{}lcccccc@{}}
 \toprule
@@ -397,7 +396,7 @@ BEX (No Certification) & 60~s & 9/3/4 & -0.01725 & 0.500 & -1.000 & setB-04 exce
 \centering
 \scriptsize
 \setlength{\tabcolsep}{3pt}
-\caption{Complete audit ledger of 13 public academic and NREN maintenance repositories screened against the frozen external maintenance contract (UTC cutoff: 2026-12-22T23:59:59Z). None of the screened archives met all inclusion criteria; no synthetic or post-hoc outage annotations were used.}
+\caption{Screening summary of 13 public academic and NREN maintenance repositories screened against the archived external-audit specification (UTC cutoff: 2026-12-22T23:59:59Z). None of the screened archives met all inclusion criteria; no synthetic or post-hoc outage annotations were used.}
 \label{tab:supp_external}
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.2cm}>{\raggedright\arraybackslash}p{2.9cm}>{\raggedright\arraybackslash}p{1.7cm}>{\raggedright\arraybackslash}p{2.2cm}c>{\raggedright\arraybackslash}p{6.1cm}@{}}
 \toprule
@@ -428,45 +427,45 @@ EXT-SCR-13 & SURF / CESNET / SWITCH / Belnet & EU NRENs & Public service-level b
 \centering
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
-\caption{Complete profile of all 32 official Orange ROADEF/EURO~2026 benchmark instances (commit \texttt{8362c373f3db}). SetA uses $T=2, K=6$ (1 outage in the non-nominal period); SetB uses $T=12, K=8$ (11 equal-budget non-nominal transitions). HeldOut$^*$ marks setB-02, which had prior read-only archival exposure; dual-cohort sensitivities appear in Table~\ref{tab:supp_cohorts}.}
+\caption{Complete profile of all 32 official Orange ROADEF/EURO~2026 benchmark instances (commit \texttt{8362c373f3db}). SetA uses $T=2, K=6$ (1 outage in the non-nominal period); SetB uses $T=12, K=8$ (11 equal-budget non-nominal transitions). SetB-6$^*$ marks setB-02, which had prior read-only archival exposure; dual-cohort sensitivities appear in Table~\ref{tab:supp_cohorts}.}
 \label{tab:supp_orange32}
 \begin{tabular}{@{}lccccccccc@{}}
 \toprule
 Instance & Split & $|V|$ & $|A|$ & $|D|$ & $T / K$ & $\kappa_t$ ($\sum\kappa$) & Outages/p (Tot.) & Zero\% & Sprint Best MLU \\
 \midrule
-setA-01 & Dev & 20 & 80 & 40 & 2/6 & 51 & 1 & 1.2\% & 0.929383 (S8) \\
-setA-02 & Eval & 30 & 150 & 45 & 2/6 & 63 & 1 & 0.0\% & 0.903074 (S69) \\
-setA-03 & Dev & 50 & 250 & 20 & 2/6 & 53 & 1 & 0.0\% & 0.943543 (S69) \\
-setA-04 & Eval & 50 & 250 & 200 & 2/6 & 44 & 1 & 2.0\% & 0.581237 (J27) \\
-setA-05 & Dev & 100 & 396 & 100 & 2/6 & 1 & 1 & 0.0\% & 0.204985 (S2) \\
-setA-06 & Eval & 100 & 500 & 500 & 2/6 & 13 & 1 & 0.0\% & 0.098591 (J50) \\
-setA-07 & Dev & 100 & 500 & 800 & 2/6 & 90 & 1 & 1.0\% & 0.907989 (J50) \\
-setA-08 & Eval & 150 & 654 & 200 & 2/6 & 13 & 1 & 0.0\% & 0.318903 (S22) \\
-setA-09 & Dev & 150 & 750 & 200 & 2/6 & 18 & 1 & 0.8\% & 0.849650 (S2) \\
-setA-10 & Eval & 150 & 966 & 1000 & 2/6 & 1 & 1 & 0.0\% & 0.071739 (S2) \\
-setA-11 & Dev & 200 & 1000 & 400 & 2/6 & 89 & 1 & 0.9\% & 0.785788 (J27) \\
-setA-12 & Eval & 200 & 898 & 400 & 2/6 & 13 & 1 & 0.0\% & 0.879872 (S22) \\
-setA-13 & Dev & 200 & 1000 & 2000 & 2/6 & 12 & 1 & 0.0\% & 0.041025 (J50) \\
-setA-14 & Eval & 250 & 1108 & 600 & 2/6 & 13 & 1 & 0.0\% & 0.517621 (S2) \\
-setA-15 & Dev & 250 & 1250 & 600 & 2/6 & 54 & 1 & 1.3\% & 0.898695 (S2) \\
-setA-16 & Eval & 250 & 1452 & 4800 & 2/6 & 13 & 1 & 0.0\% & 0.044262 (S2) \\
-setA-17 & Dev & 300 & 1270 & 2000 & 2/6 & 1 & 1 & 0.0\% & 0.424192 (S22) \\
-setA-18 & Eval & 300 & 1500 & 2000 & 2/6 & 89 & 1 & 1.0\% & 0.999998 (S22) \\
-setA-19 & Dev & 300 & 1998 & 6000 & 2/6 & 13 & 1 & 0.0\% & 0.046838 (S22) \\
-setA-20 & Eval & 400 & 2000 & 6000 & 2/6 & 90 & 1 & 0.8\% & 0.991312 (S67) \\
+setA-01 & Dev-16 & 20 & 80 & 40 & 2/6 & 51 & 1 & 1.2\% & 0.929383 (S8) \\
+setA-02 & SetA-10 & 30 & 150 & 45 & 2/6 & 63 & 1 & 0.0\% & 0.903074 (S69) \\
+setA-03 & Dev-16 & 50 & 250 & 20 & 2/6 & 53 & 1 & 0.0\% & 0.943543 (S69) \\
+setA-04 & SetA-10 & 50 & 250 & 200 & 2/6 & 44 & 1 & 2.0\% & 0.581237 (J27) \\
+setA-05 & Dev-16 & 100 & 396 & 100 & 2/6 & 1 & 1 & 0.0\% & 0.204985 (S2) \\
+setA-06 & SetA-10 & 100 & 500 & 500 & 2/6 & 13 & 1 & 0.0\% & 0.098591 (J50) \\
+setA-07 & Dev-16 & 100 & 500 & 800 & 2/6 & 90 & 1 & 1.0\% & 0.907989 (J50) \\
+setA-08 & SetA-10 & 150 & 654 & 200 & 2/6 & 13 & 1 & 0.0\% & 0.318903 (S22) \\
+setA-09 & Dev-16 & 150 & 750 & 200 & 2/6 & 18 & 1 & 0.8\% & 0.849650 (S2) \\
+setA-10 & SetA-10 & 150 & 966 & 1000 & 2/6 & 1 & 1 & 0.0\% & 0.071739 (S2) \\
+setA-11 & Dev-16 & 200 & 1000 & 400 & 2/6 & 89 & 1 & 0.9\% & 0.785788 (J27) \\
+setA-12 & SetA-10 & 200 & 898 & 400 & 2/6 & 13 & 1 & 0.0\% & 0.879872 (S22) \\
+setA-13 & Dev-16 & 200 & 1000 & 2000 & 2/6 & 12 & 1 & 0.0\% & 0.041025 (J50) \\
+setA-14 & SetA-10 & 250 & 1108 & 600 & 2/6 & 13 & 1 & 0.0\% & 0.517621 (S2) \\
+setA-15 & Dev-16 & 250 & 1250 & 600 & 2/6 & 54 & 1 & 1.3\% & 0.898695 (S2) \\
+setA-16 & SetA-10 & 250 & 1452 & 4800 & 2/6 & 13 & 1 & 0.0\% & 0.044262 (S2) \\
+setA-17 & Dev-16 & 300 & 1270 & 2000 & 2/6 & 1 & 1 & 0.0\% & 0.424192 (S22) \\
+setA-18 & SetA-10 & 300 & 1500 & 2000 & 2/6 & 89 & 1 & 1.0\% & 0.999998 (S22) \\
+setA-19 & Dev-16 & 300 & 1998 & 6000 & 2/6 & 13 & 1 & 0.0\% & 0.046838 (S22) \\
+setA-20 & SetA-10 & 400 & 2000 & 6000 & 2/6 & 90 & 1 & 0.8\% & 0.991312 (S67) \\
 \midrule
-setB-01 & Dev & 264 & 864 & 6519 & 12/8 & 26 (286) & 2 (22) & 32.5\% & --- \\
-setB-02 & HeldOut* & 380 & 2806 & 3423 & 12/8 & 10 (110) & 6 (66) & 1.1\% & --- \\
-setB-03 & Dev & 408 & 1260 & 7561 & 12/8 & 10 (110) & 3 (33) & 1.0\% & --- \\
-setB-04 & HeldOut & 408 & 1616 & 6874 & 12/8 & 78 (858) & 3 (33) & 1.0\% & --- \\
-setB-05 & Dev & 547 & 1512 & 5714 & 12/8 & 31 (341) & 3 (33) & 29.5\% & --- \\
-setB-06 & HeldOut & 598 & 1740 & 6985 & 12/8 & 10 (110) & 3 (33) & 1.1\% & --- \\
-setB-07 & Dev & 615 & 2444 & 2546 & 12/8 & 26 (286) & 5 (55) & 1.0\% & --- \\
-setB-08 & HeldOut & 789 & 3982 & 6000 & 12/8 & 10 (110) & 8 (88) & 1.0\% & --- \\
-setB-09 & Dev & 790 & 2522 & 3140 & 12/8 & 10 (110) & 5 (55) & 1.0\% & --- \\
-setB-10 & HeldOut & 811 & 2594 & 15000 & 12/8 & 10 (110) & 5 (55) & 20.7\% & --- \\
-setB-11 & Dev & 1260 & 5036 & 14908 & 12/8 & 41 (451) & 10 (110) & 0.1\% & --- \\
-setB-12 & HeldOut & 1263 & 4454 & 15000 & 12/8 & 10 (110) & 9 (99) & 69.4\% & --- \\
+setB-01 & Dev-16 & 264 & 864 & 6519 & 12/8 & 26 (286) & 2 (22) & 32.5\% & --- \\
+setB-02 & SetB-6* & 380 & 2806 & 3423 & 12/8 & 10 (110) & 6 (66) & 1.1\% & --- \\
+setB-03 & Dev-16 & 408 & 1260 & 7561 & 12/8 & 10 (110) & 3 (33) & 1.0\% & --- \\
+setB-04 & SetB-6 & 408 & 1616 & 6874 & 12/8 & 78 (858) & 3 (33) & 1.0\% & --- \\
+setB-05 & Dev-16 & 547 & 1512 & 5714 & 12/8 & 31 (341) & 3 (33) & 29.5\% & --- \\
+setB-06 & SetB-6 & 598 & 1740 & 6985 & 12/8 & 10 (110) & 3 (33) & 1.1\% & --- \\
+setB-07 & Dev-16 & 615 & 2444 & 2546 & 12/8 & 26 (286) & 5 (55) & 1.0\% & --- \\
+setB-08 & SetB-6 & 789 & 3982 & 6000 & 12/8 & 10 (110) & 8 (88) & 1.0\% & --- \\
+setB-09 & Dev-16 & 790 & 2522 & 3140 & 12/8 & 10 (110) & 5 (55) & 1.0\% & --- \\
+setB-10 & SetB-6 & 811 & 2594 & 15000 & 12/8 & 10 (110) & 5 (55) & 20.7\% & --- \\
+setB-11 & Dev-16 & 1260 & 5036 & 14908 & 12/8 & 41 (451) & 10 (110) & 0.1\% & --- \\
+setB-12 & SetB-6 & 1263 & 4454 & 15000 & 12/8 & 10 (110) & 9 (99) & 69.4\% & --- \\
 \bottomrule
 \end{tabular}
 \par\smallskip\footnotesize
@@ -499,7 +498,8 @@ Virtual Best Solver (VBS) / Extended VBS (VBS+) & \texttt{BEST\_SL} / \texttt{BE
 Unpinned floor-skip coupling / Single-row pre-filter & \texttt{FAIL-1} (\texttt{proposals.hpp:22,85}) / \texttt{BS3} (\texttt{method.hpp:42}) \\
 Search blind spots / Cross-seed flips / Non-memoized recursion & \texttt{BS1--BS5} (\texttt{FAIL-3}) / \texttt{FAIL-4} / \texttt{FAIL-6} \\
 Indep. partner commits / Frozen dead slot \& triple relock & \texttt{FAIL-5} / \texttt{FAIL-7} (\texttt{p[12]=0}, 3$\times$ relock) \\
-Post-evaluation SL-2 timing re-check / Frozen primary batch & \texttt{OPT-01 (V1.1)} / \texttt{EXP-S4-B2-MAIN (b2\_main, 704 cells)} \\
+Exploratory SL-2 timing re-check / Primary batch & \texttt{OPT-01 (V1.1)} / \texttt{EXP-S4-B2-MAIN (b2\_main, 704 cells)} \\
+Test-16 / SetA-10 / SetB-6 / Orange-32 / Corridor-36 & \texttt{Reserved 16} / \texttt{Eval 10} / \texttt{HeldOut 6} / \texttt{ALL 32} / \texttt{corridor36} \\
 \bottomrule
 \end{tabular}
 \end{table}

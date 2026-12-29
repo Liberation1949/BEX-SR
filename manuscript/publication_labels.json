@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "round": "r2",
+  "venue": "Computers & Operations Research (Elsevier, ISSN 0305-0548)",
+  "description": "Single source of truth decoupling Tier-1 internal archive identifiers from publication-layer display labels across prose, tables, and vector PDF figures. Tier-1 data in formal_experiments/ remain strictly untouched.",
+  "cohorts": {
+    "ALL 32": { "en": "Orange-32", "zh": "Orange-32" },
+    "Orange 32": { "en": "Orange-32", "zh": "Orange-32" },
+    "Dev 16": { "en": "Dev-16", "zh": "Dev-16" },
+    "Reserved 16": { "en": "Test-16", "zh": "Test-16" },
+    "Eval 10": { "en": "SetA-10", "zh": "SetA-10" },
+    "HeldOut 6": { "en": "SetB-6", "zh": "SetB-6" },
+    "Heavy 4": { "en": "4 Largest (300 s)", "zh": "4 个最大算例（300 s）" },
+    "Strict 6": { "en": "Uninspected 6 (desc.)", "zh": "未检视 6 例（描述性）" },
+    "corridor36": { "en": "Corridor-36", "zh": "Corridor-36" },
+    "Synth36": { "en": "Corridor-36", "zh": "Corridor-36" }
+  },
+  "methods": {
+    "BEST_SL": { "en": "VBS", "zh": "VBS" },
+    "Best SL Envelope": { "en": "VBS", "zh": "VBS" },
+    "BEST_SL_PLUS": { "en": "VBS+", "zh": "VBS+" },
+    "Best SL+ Envelope": { "en": "VBS+", "zh": "VBS+" },
+    "BEX_NO_FLOOR_HEUR": { "en": "Floor-Skip Off", "zh": "关闭未锁跳过" },
+    "BEX_0": { "en": "BEX₀", "zh": "BEX₀" }
+  },
+  "terms": {
+    "rep 0": { "en": "seed 0", "zh": "种子 0" },
+    "replicate 0": { "en": "seed 0", "zh": "种子 0" },
+    "Both-stuck": { "en": "Mutually blocked", "zh": "互阻配对" },
+    "Zero-Overlap Corridors": { "en": "Corridor-36 (Disjoint)", "zh": "Corridor-36（不交走廊）" }
+  }
+}
